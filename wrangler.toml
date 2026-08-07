@@ -1,0 +1,12 @@
+name = "catwalks-and-ladders"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "catwalks-ladders-db"
+database_id = "a5fb85a7-39b8-4989-92cf-2fd324ff8feb"
+
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "catwalks-ladders-uploads"
