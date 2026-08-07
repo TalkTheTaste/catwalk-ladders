@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CustomLadders by ABT | Industrial Ladders Built to Spec</title>
+<meta name="description" content="Custom industrial ladders manufactured to your exact specification. Galvanized, stainless steel, aluminium. Dubai, UAE.">
+<meta property="og:type"        content="website">
+<meta property="og:title"       content="CustomLadders by ABT — Industrial Ladders Built to Spec">
+<meta property="og:description" content="Custom industrial ladders manufactured to your exact dimensions. Galvanized, stainless steel, aluminium. Delivered across the UAE.">
+<meta property="og:url"         content="https://catwalk-ladders.com/">
+<meta property="og:image"       content="https://catwalk-ladders.com/og-image.png">
+<meta property="og:site_name"   content="CustomLadders by ABT">
+<meta name="twitter:card"       content="summary_large_image">
+<meta name="twitter:title"      content="CustomLadders by ABT — Industrial Ladders Built to Spec">
+<meta name="twitter:description" content="Custom industrial ladders manufactured to your exact dimensions. UAE delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0C0C0B;--ink-2:#1E1E1C;
+  --paper:#F7F5F0;--paper-2:#EFECE5;--paper-3:#E0DDD6;
+  --gold:#C8960C;--gold-2:#E8B020;--gold-3:#F5D060;--gold-pale:#FAF0D0;
+  --steel:#6B7280;--steel-2:#9CA3AF;
+  --green:#15803D;--green-bg:#F0FDF4;
+  --red:#DC2626;--warn:#92400E;--warn-bg:#FFFBEB;
+  --r:10px;--r-lg:16px;--r-xl:22px;
+  --sh:0 2px 8px rgba(12,12,11,.06);
+  --sh-lg:0 8px 32px rgba(12,12,11,.1);
+  --sh-xl:0 24px 64px rgba(12,12,11,.2);
+}
+html{scroll-behavior:smooth}
+
+/* ── PAGE TRANSITIONS ── */
+body{opacity:1;transition:opacity .2s ease}
+body.page-leaving{opacity:0}
+.fade-in{animation:fadeInUp .5s ease both}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── MICRO ANIMATIONS ── */
+.hero-tag .tag-dot{animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* Stagger children */
+.hero-stats .hs{animation:fadeInUp .4s ease both}
+.hero-stats .hs:nth-child(1){animation-delay:.05s}
+.hero-stats .hs:nth-child(2){animation-delay:.1s}
+.hero-stats .hs:nth-child(3){animation-delay:.15s}
+.hero-stats .hs:nth-child(4){animation-delay:.2s}
+
+.hiw-item{animation:fadeInUp .4s ease both}
+.hiw-item:nth-child(1){animation-delay:.05s}
+.hiw-item:nth-child(2){animation-delay:.1s}
+.hiw-item:nth-child(3){animation-delay:.15s}
+.hiw-item:nth-child(4){animation-delay:.2s}
+
+/* Hover lifts */
+.opt-item{transition:all .15s cubic-bezier(.25,.8,.3,1)}
+.opt-item:not(.active):hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(12,12,11,.08)}
+.order-btn{transition:all .2s cubic-bezier(.25,.8,.3,1)}
+.order-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(200,150,12,.3)}
+.btn-dark{transition:all .15s cubic-bezier(.25,.8,.3,1)}
+.btn-dark:hover{transform:translateY(-1px)}
+
+/* Price card pulse on change */
+@keyframes priceFlash{0%{background:rgba(200,150,12,.08)}100%{background:transparent}}
+.pc-total.flashing .pc-tv{animation:priceFlash .4s ease}
+
+/* Smooth modal */
+.modal-overlay{transition:opacity .2s ease}
+.modal-overlay:not(.open){opacity:0;pointer-events:none}
+
+/* Scroll-reveal for sections */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+body{font-family:'Geist',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:900;
+  background:rgba(247,245,240,.96);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--paper-3);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:60px;padding:0 clamp(16px,4vw,48px);
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-main{font-family:'Instrument Serif',serif;font-size:21px;color:var(--ink);letter-spacing:-0.02em;line-height:1}
+.brand-main em{color:var(--gold);font-style:normal}
+.brand-sep{width:1px;height:28px;background:var(--paper-3)}
+.brand-sub{display:flex;flex-direction:column}
+.brand-by{font-size:9px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);line-height:1;margin-bottom:2px}
+.brand-name{font-size:11px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink);line-height:1}
+.nav-desktop{display:flex;align-items:center;gap:4px}
+.nav-link{font-size:14px;color:var(--steel);text-decoration:none;padding:7px 12px;border-radius:8px;transition:all .15s;white-space:nowrap}
+.nav-link:hover{color:var(--ink);background:var(--paper-2)}
+.nav-cta{background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:8px;font-size:14px;font-weight:500;text-decoration:none;transition:all .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--ink-2)}
+.burger{display:none;background:none;border:1px solid var(--paper-3);border-radius:8px;cursor:pointer;padding:7px 10px;font-size:18px;color:var(--ink);line-height:1;transition:all .15s}
+.burger:hover{background:var(--paper-2)}
+
+/* Mobile nav drawer */
+.nav-drawer{
+  display:none;
+  position:fixed;top:60px;left:0;right:0;bottom:0;
+  background:var(--paper);
+  z-index:800;
+  flex-direction:column;
+  padding:20px clamp(16px,4vw,48px);
+  gap:6px;
+  border-top:1px solid var(--paper-3);
+  overflow-y:auto;
+}
+.nav-drawer.open{display:flex}
+.drawer-link{
+  display:block;font-size:16px;font-weight:400;color:var(--ink);
+  text-decoration:none;padding:14px 16px;border-radius:var(--r);
+  transition:background .12s;
+}
+.drawer-link:hover{background:var(--paper-2)}
+.drawer-cta{
+  display:block;text-align:center;
+  background:var(--ink);color:var(--paper);
+  padding:14px 16px;border-radius:var(--r);
+  font-size:16px;font-weight:500;text-decoration:none;margin-top:8px;
+}
+@media(max-width:700px){
+  .nav-desktop{display:none}
+  .burger{display:block}
+}
+
+/* ── HERO ── */
+.hero{
+  max-width:1200px;margin:0 auto;
+  padding:clamp(48px,8vw,100px) clamp(16px,4vw,48px) clamp(40px,6vw,72px);
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:32px}}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--gold-pale);border:1px solid rgba(200,150,12,.25);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.tag-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.tag-txt{font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:'Instrument Serif',serif;font-size:clamp(38px,6.5vw,72px);font-weight:400;line-height:1.07;letter-spacing:-0.03em;margin-bottom:18px}
+h1 em{font-style:italic;color:var(--steel)}
+.hero-desc{font-size:clamp(15px,1.8vw,17px);color:var(--steel);font-weight:300;max-width:460px;margin-bottom:28px;line-height:1.75;text-align:justify}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-dark{background:var(--ink);color:var(--paper);padding:12px 24px;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;text-decoration:none;border:none;cursor:pointer;transition:all .15s}
+.btn-dark:hover{background:var(--ink-2);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);padding:12px 24px;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;text-decoration:none;border:1.5px solid var(--paper-3);cursor:pointer;transition:all .15s}
+.btn-ghost:hover{border-color:var(--ink);background:var(--paper-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--paper-3);border:1px solid var(--paper-3);border-radius:var(--r-lg);overflow:hidden;margin-top:36px}
+@media(max-width:480px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.hs{background:var(--paper);padding:16px 12px;text-align:center}
+.hs-v{font-family:'Instrument Serif',serif;font-size:24px;color:var(--ink);letter-spacing:-0.02em;line-height:1}
+.hs-l{font-size:11px;color:var(--steel-2);margin-top:4px}
+.hero-card{background:var(--ink);border-radius:var(--r-xl);padding:26px;box-shadow:var(--sh-xl);position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:rgba(200,150,12,.06);pointer-events:none}
+.hc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:16px}
+.hc-row{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.hc-row:last-of-type{border-bottom:none}
+.hc-name{font-size:13px;color:rgba(255,255,255,.75)}
+.hc-price{font-family:'Geist Mono',monospace;font-size:13px;color:var(--gold-3)}
+.hc-note{margin-top:16px;background:rgba(200,150,12,.1);border:1px solid rgba(200,150,12,.2);border-radius:var(--r);padding:12px 14px;font-size:12px;color:var(--gold-2);line-height:1.6}
+.hc-note strong{display:block;font-size:13px;color:var(--gold-3);margin-bottom:3px}
+
+/* ── SECTIONS ── */
+.section{max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(16px,4vw,48px)}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px}
+.eyebrow.muted{color:var(--steel-2)}
+.eyebrow.gold{color:var(--gold)}
+h2{font-family:'Instrument Serif',serif;font-size:clamp(28px,3.5vw,46px);font-weight:400;line-height:1.15;letter-spacing:-0.02em}
+
+/* ── ABOUT ── */
+.about-wrap{background:var(--ink)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about-wrap h2{color:var(--paper);margin-bottom:20px}
+.about-wrap h2 em{font-style:italic;color:rgba(247,245,240,.4)}
+.about-p{font-size:15px;color:rgba(247,245,240,.55);line-height:1.8;font-weight:300;margin-bottom:16px;text-align:justify}
+.platform-note{margin-top:22px;padding:14px 16px;background:rgba(200,150,12,.08);border:1px solid rgba(200,150,12,.18);border-radius:var(--r);font-size:13px;color:var(--gold-2);line-height:1.6}
+.platform-note strong{color:var(--gold-3);display:block;margin-bottom:4px}
+.svc-list{display:flex;flex-direction:column;gap:1px;background:rgba(255,255,255,.05);border-radius:var(--r-lg);overflow:hidden}
+.svc{background:rgba(255,255,255,.04);padding:18px 20px}
+.svc-title{font-size:14px;font-weight:500;color:var(--paper);margin-bottom:4px}
+.svc-desc{font-size:13px;color:rgba(247,245,240,.38);line-height:1.6;text-align:justify}
+.parent-row{margin-top:18px;display:flex;align-items:center;gap:14px;padding:14px 18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:var(--r)}
+.pr-div{width:1px;height:32px;background:rgba(255,255,255,.1);flex-shrink:0}
+.pr-lbl{font-size:10px;color:rgba(247,245,240,.3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:3px}
+.pr-val{font-size:13px;font-weight:500;color:var(--paper)}
+
+/* ── HOW IT WORKS ── */
+.hiw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--paper-3);border:1px solid var(--paper-3);border-radius:var(--r-xl);overflow:hidden;margin-top:32px}
+@media(max-width:680px){.hiw-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.hiw-grid{grid-template-columns:1fr}}
+.hiw-item{background:var(--paper);padding:24px 20px}
+.hiw-n{font-family:'Geist Mono',monospace;font-size:11px;color:var(--steel-2);margin-bottom:14px}
+.hiw-icon{font-size:24px;margin-bottom:12px;line-height:1}
+.hiw-title{font-size:15px;font-weight:500;margin-bottom:6px}
+.hiw-body{font-size:13px;color:var(--steel);line-height:1.7;text-align:justify}
+
+/* ── CONFIGURATOR ── */
+.config-wrap{background:var(--paper-2);border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3)}
+.config-layout{display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;margin-top:0}
+@media(max-width:900px){.config-layout{grid-template-columns:1fr}}
+.config-col{display:flex;flex-direction:column;gap:14px}
+.cc{background:var(--paper);border:1px solid var(--paper-3);border-radius:var(--r-lg);padding:20px}
+.cc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:12px}
+/* Slider */
+.len-big{display:flex;align-items:baseline;gap:6px;margin-bottom:12px}
+.len-num{font-family:'Instrument Serif',serif;font-size:52px;color:var(--ink);line-height:1;letter-spacing:-0.03em}
+.len-unit{font-size:20px;color:var(--steel);font-weight:300}
+.len-note{font-size:12px;color:var(--steel-2);margin-bottom:12px}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;background:var(--paper-3);border-radius:2px;outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;background:var(--ink);border-radius:50%;cursor:pointer;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--paper-3);transition:box-shadow .15s}
+input[type=range]::-webkit-slider-thumb:hover{box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--ink)}
+.len-marks{display:flex;justify-content:space-between;font-family:'Geist Mono',monospace;font-size:11px;color:var(--steel-2);margin-top:6px}
+/* Options */
+.opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:440px){.opt-grid{grid-template-columns:1fr}}
+.opt-item{padding:13px;border:1.5px solid var(--paper-3);border-radius:var(--r);cursor:pointer;transition:all .12s;background:var(--paper);user-select:none}
+.opt-item:hover{border-color:var(--steel-2);background:var(--paper-2)}
+.opt-item.active{border-color:var(--ink);background:var(--ink)}
+.opt-radio{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--paper-3);margin-bottom:9px;position:relative;transition:all .12s;flex-shrink:0}
+.opt-item.active .opt-radio{border-color:var(--paper);background:var(--paper)}
+.opt-radio::after{content:'';width:7px;height:7px;border-radius:50%;background:var(--ink);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0;transition:opacity .12s}
+.opt-item.active .opt-radio::after{opacity:1}
+.opt-name{font-size:13px;font-weight:500;color:var(--ink)}
+.opt-item.active .opt-name{color:var(--paper)}
+.opt-sub{font-size:11px;color:var(--steel);margin-top:2px}
+.opt-item.active .opt-sub{color:rgba(247,245,240,.5)}
+.opt-price{font-family:'Geist Mono',monospace;font-size:12px;color:var(--steel);margin-top:7px}
+.opt-item.active .opt-price{color:var(--gold-3)}
+/* Toggle */
+.tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.tog-name{font-size:15px;font-weight:500}
+.tog-sub{font-size:12px;color:var(--steel);margin-top:2px}
+.tog-sw{position:relative;width:46px;height:26px;cursor:pointer;flex-shrink:0}
+.tog-sw input{opacity:0;width:0;height:0;position:absolute}
+.tog-track{position:absolute;inset:0;background:var(--paper-3);border-radius:999px;transition:background .2s}
+.tog-sw input:checked+.tog-track{background:var(--ink)}
+.tog-thumb{position:absolute;top:3px;left:3px;width:20px;height:20px;background:var(--paper);border-radius:50%;transition:transform .2s;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.tog-sw input:checked~.tog-thumb{transform:translateX(20px)}
+.cage-note{margin-top:12px;padding:10px 13px;background:var(--gold-pale);border:1px solid rgba(200,150,12,.2);border-radius:var(--r);font-size:12px;color:var(--warn);line-height:1.5;display:none}
+.cage-note.show{display:block}
+/* Price card */
+.price-sticky{position:sticky;top:76px}
+@media(max-width:900px){.price-sticky{position:static}}
+.price-card{background:var(--ink);border-radius:var(--r-xl);padding:24px;box-shadow:var(--sh-xl);position:relative;overflow:hidden}
+.price-card::before{content:'';position:absolute;top:-50px;right:-50px;width:150px;height:150px;border-radius:50%;background:rgba(200,150,12,.06);pointer-events:none}
+.pc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:18px}
+.pc-line{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.pc-line:last-of-type{border-bottom:none}
+.pc-ll{font-size:13px;color:rgba(255,255,255,.45)}
+.pc-lv{font-family:'Geist Mono',monospace;font-size:13px;font-weight:500;color:rgba(255,255,255,.8)}
+.pc-divider{height:1px;background:rgba(255,255,255,.1);margin:14px 0}
+.pc-total{display:flex;justify-content:space-between;align-items:baseline}
+.pc-tl{font-size:13px;color:rgba(255,255,255,.4)}
+.pc-tv{font-family:'Instrument Serif',serif;font-size:34px;color:var(--gold-3);letter-spacing:-0.02em;line-height:1}
+.pc-tcu{font-size:15px;color:rgba(245,208,96,.55);margin-right:3px}
+.order-btn{width:100%;margin-top:20px;padding:14px;background:var(--gold);border:none;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;color:var(--ink);cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;gap:8px}
+.order-btn:hover{background:var(--gold-2)}
+.pc-note{font-size:11px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;line-height:1.6}
+.stripe-badge{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:10px;font-size:11px;color:rgba(255,255,255,.2)}
+
+/* ── MODAL ── */
+.modal-overlay{
+  display:none;position:fixed;inset:0;
+  background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  z-index:1000;
+  align-items:flex-end;justify-content:center;
+  padding:0;
+}
+.modal-overlay.open{display:flex}
+@media(min-width:600px){
+  .modal-overlay{align-items:center;padding:16px}
+}
+.modal{
+  background:var(--paper);
+  width:100%;max-width:520px;
+  border-radius:20px 20px 0 0;
+  max-height:88vh;
+  display:flex;flex-direction:column;
+  overflow:hidden;
+  box-shadow:0 -4px 32px rgba(0,0,0,.25),0 0 0 1px rgba(0,0,0,.06);
+  animation:slideUp .28s cubic-bezier(.25,.8,.3,1);
+}
+@media(min-width:600px){
+  .modal{border-radius:20px;max-height:92vh;animation:popIn .22s ease}
+}
+@keyframes slideUp{from{transform:translateY(60px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes popIn{from{transform:scale(.96) translateY(6px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+
+/* Modal drag handle on mobile */
+.modal-handle{
+  display:block;width:40px;height:4px;background:var(--paper-3);
+  border-radius:2px;margin:12px auto 0;flex-shrink:0;
+}
+@media(min-width:600px){.modal-handle{display:none}}
+
+/* Modal stepper */
+.modal-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 20px;border-bottom:1px solid var(--paper-3);flex-shrink:0;
+}
+.modal-steps{display:flex;align-items:center;gap:0;flex:1}
+.ms-node{display:flex;align-items:center;gap:8px}
+.ms-dot{
+  width:26px;height:26px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:600;flex-shrink:0;transition:all .2s;
+  background:var(--paper-2);color:var(--steel-2);border:1.5px solid var(--paper-3);
+}
+.ms-dot.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ms-dot.done{background:var(--green-bg);color:var(--green);border-color:rgba(21,128,61,.22);font-size:13px}
+.ms-lbl{font-size:13px;color:var(--steel)}
+.ms-lbl.active{color:var(--ink);font-weight:500}
+.ms-conn{flex:1;height:1px;background:var(--paper-3);margin:0 10px}
+.modal-close{
+  background:var(--paper-2);border:none;cursor:pointer;
+  width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;color:var(--steel);margin-left:12px;
+  transition:all .12s;flex-shrink:0;
+}
+.modal-close:hover{background:var(--paper-3);color:var(--ink)}
+
+/* Modal content scrollable area */
+.modal-body{padding:20px;overflow-y:auto;flex:1;min-height:0}
+.modal-h{font-family:'Instrument Serif',serif;font-size:24px;font-weight:400;letter-spacing:-0.02em;margin-bottom:5px}
+.modal-sub{font-size:13px;color:var(--steel);margin-bottom:18px;line-height:1.6}
+
+/* Order summary in modal */
+.order-box{background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r);padding:14px;margin-bottom:18px}
+.ob-r{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;padding:6px 0;border-bottom:1px solid var(--paper-3)}
+.ob-r:last-of-type{border-bottom:none}
+.ob-l{color:var(--steel);flex-shrink:0;margin-right:12px}
+.ob-v{font-weight:500;color:var(--ink);text-align:right}
+.ob-total{display:flex;justify-content:space-between;padding-top:10px;margin-top:6px;border-top:1.5px solid var(--paper-3)}
+.ob-total .ob-l{font-size:14px;font-weight:600;color:var(--ink)}
+.ob-total .ob-v{font-family:'Geist Mono',monospace;font-size:15px;font-weight:600;color:var(--ink)}
+
+/* Form */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:440px){.form-row{grid-template-columns:1fr}}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:500;color:var(--steel);margin-bottom:5px;letter-spacing:0.02em}
+.field input,.field select{
+  width:100%;padding:11px 13px;
+  border:1.5px solid var(--paper-3);border-radius:var(--r);
+  font-family:'Geist',sans-serif;font-size:15px;color:var(--ink);
+  background:var(--paper);outline:none;transition:border .12s;
+  -webkit-appearance:none;appearance:none;
+}
+.field input:focus,.field select:focus{border-color:var(--ink)}
+.phone-wrap{
+  display:flex;align-items:stretch;
+  border:1.5px solid var(--paper-3);border-radius:var(--r);
+  background:var(--paper);transition:border .12s;overflow:hidden;
+}
+.phone-wrap:focus-within{border-color:var(--ink)}
+.phone-pre{
+  padding:11px 12px 11px 13px;font-size:15px;font-weight:500;
+  color:var(--steel);border-right:1.5px solid var(--paper-3);
+  background:var(--paper-2);white-space:nowrap;
+  display:flex;align-items:center;flex-shrink:0;
+}
+.phone-wrap input{
+  border:none;outline:none;background:transparent;
+  font-family:'Geist',sans-serif;font-size:15px;color:var(--ink);
+  padding:11px 13px;width:100%;-webkit-appearance:none;
+}
+/* Error */
+.field-err{
+  display:none;font-size:12px;color:var(--red);
+  margin-top:5px;padding:8px 11px;
+  background:#fef2f2;border:1px solid rgba(220,38,38,.15);border-radius:7px;
+}
+
+/* Stripe info box */
+.stripe-box{
+  background:var(--paper-2);border:1px solid var(--paper-3);
+  border-radius:var(--r);padding:13px 15px;
+  font-size:13px;color:var(--steel);line-height:1.6;margin-top:4px;
+}
+.stripe-box strong{color:var(--ink);display:block;margin-bottom:4px;font-size:14px}
+
+/* Modal footer */
+.modal-footer{
+  display:flex;gap:10px;padding:14px 20px;
+  border-top:1px solid var(--paper-3);flex-shrink:0;
+  background:var(--paper);
+}
+.btn-back{
+  padding:11px 18px;border:1.5px solid var(--paper-3);
+  border-radius:var(--r);background:var(--paper);
+  font-family:'Geist',sans-serif;font-size:14px;
+  cursor:pointer;color:var(--steel);transition:all .12s;white-space:nowrap;
+}
+.btn-back:hover{border-color:var(--ink);color:var(--ink)}
+.btn-go{
+  flex:1;padding:11px;border:none;border-radius:var(--r);
+  background:var(--ink);font-family:'Geist',sans-serif;
+  font-size:14px;font-weight:500;color:var(--paper);
+  cursor:pointer;transition:all .15s;
+}
+.btn-go:hover{background:var(--ink-2)}
+.btn-go:disabled{background:var(--paper-3);color:var(--steel-2);cursor:not-allowed}
+
+/* ── FOOTER ── */
+.footer-wrap{background:var(--ink-2,#1e1e1c);border-top:1px solid rgba(255,255,255,.05)}
+.footer-main{
+  max-width:1200px;margin:0 auto;
+  padding:clamp(36px,5vw,60px) clamp(16px,4vw,48px);
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;
+}
+@media(max-width:640px){.footer-main{grid-template-columns:1fr;gap:28px}}
+.f-logo{font-family:'Instrument Serif',serif;font-size:20px;color:var(--paper);letter-spacing:-0.02em;margin-bottom:4px}
+.f-logo em{color:var(--gold-2);font-style:normal}
+.f-by{font-size:10px;color:rgba(247,245,240,.28);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px}
+.f-desc{font-size:13px;color:rgba(247,245,240,.35);line-height:1.75;max-width:260px}
+.f-col-h{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:12px}
+.f-link{display:block;font-size:13px;color:rgba(247,245,240,.42);text-decoration:none;margin-bottom:8px;transition:color .12s}
+.f-link:hover{color:var(--paper)}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  padding:12px clamp(16px,4vw,48px);
+  border-top:1px solid rgba(255,255,255,.05);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+}
+.f-copy{font-size:12px;color:rgba(247,245,240,.2)}
+.hidden{display:none!important}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+@media(max-width:700px){.map-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <span class="brand-main">Custom<em>Ladders</em></span>
+      <span class="brand-sep"></span>
+      <span class="brand-sub">
+        <span class="brand-by">by</span>
+        <span class="brand-name">ABT</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Menu">☰</button>
+    <div class="nav-desktop">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#how-it-works" class="nav-link">How it works</a>
+      <a href="/track" class="nav-link">Track order</a>
+      <a href="#configurator" class="nav-cta">Configure yours →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="nav-drawer" id="nav-drawer">
+  <a href="#about" class="drawer-link" onclick="closeNav()">About</a>
+  <a href="#how-it-works" class="drawer-link" onclick="closeNav()">How it works</a>
+  <a href="/track" class="drawer-link" onclick="closeNav()">Track your order</a>
+  <a href="#configurator" class="drawer-cta" onclick="closeNav()">Configure yours →</a>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <div>
+    <div class="hero-tag"><span class="tag-dot"></span><span class="tag-txt">Made to order · Dubai, UAE</span></div>
+    <h1>Industrial ladders<br>built <em>exactly</em><br>to spec</h1>
+    <p class="hero-desc">Every ladder is fabricated to your dimensions. Choose your material, length, cage, and finish — we manufacture and deliver to site across the UAE.</p>
+    <div class="hero-btns">
+      <a href="#configurator" class="btn-dark">Configure & price →</a>
+      <a href="#about" class="btn-ghost">About ABT</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><div class="hs-v">0.6m</div><div class="hs-l">Standard width</div></div>
+      <div class="hs"><div class="hs-v">1–20m</div><div class="hs-l">Lengths</div></div>
+      <div class="hs"><div class="hs-v">200kg</div><div class="hs-l">Up to 200kg load</div></div>
+      <div class="hs"><div class="hs-v">4</div><div class="hs-l">Choice of materials</div></div>
+    </div>
+  </div>
+  <div>
+    <div class="hero-card">
+      <div class="hc-lbl">Material pricing · per metre</div>
+      <div class="hc-row"><span class="hc-name">Galvanized MS</span><span class="hc-price">AED 578/m</span></div>
+      <div class="hc-row"><span class="hc-name">Stainless Steel SS316</span><span class="hc-price">AED 770/m</span></div>
+      <div class="hc-row"><span class="hc-name">Aluminium (LD)</span><span class="hc-price">AED 413/m</span></div>
+      <div class="hc-row"><span class="hc-name">Aluminium (HD)</span><span class="hc-price">AED 660/m</span></div>
+      <div class="hc-note"><strong>Safety cage available</strong>Always fabricated 2m shorter than the ladder. Priced per metre on selected material.</div>
+    </div>
+  </div>
+  </div>
+</div>
+
+
+<!-- ABOUT -->
+<div class="about-wrap" id="about">
+  <div class="section">
+    <div class="about-grid">
+      <div>
+        <div class="eyebrow gold">About us</div>
+        <h2>Steel fabrication<br><em>at its core</em></h2>
+        <p class="about-p">ABT Steel Contracting LLC is a UAE-based steel fabrication and contracting company with deep roots in industrial construction and structural steel works across the Emirates. Under the ABT brand, we deliver precision-engineered steel solutions for commercial, industrial, and infrastructure projects.</p>
+        <p class="about-p">CustomLadders by ABT is our dedicated ladder manufacturing division — specialising in industrial-grade access ladders built entirely to customer specification. From offshore facilities and warehouses to commercial buildings and construction sites, we supply ladders that meet exact dimensional, load, and finish requirements.</p>
+        <p class="about-p">With over a decade of steel fabrication expertise, every ladder that leaves our workshop is measured, quality-checked, and built to last.</p>
+        <div class="platform-note"><strong>About this platform</strong>This ordering platform is a convenient way to submit and configure your ladder requirements online. All orders are reviewed by our team — you will receive direct follow-up from us after your payment is confirmed via Stripe.</div>
+      </div>
+      <div>
+        <div class="svc-list">
+          <div class="svc"><div class="svc-title">Custom fabrication</div><div class="svc-desc">Every ladder built to your specified length, material, and configuration. No off-the-shelf compromises.</div></div>
+          <div class="svc"><div class="svc-title">Safety cage engineering</div><div class="svc-desc">Caged ladder systems to UAE safety standards. Cage always fabricated 2m shorter than the ladder.</div></div>
+          <div class="svc"><div class="svc-title">Surface treatment</div><div class="svc-desc">Raw, powdercoated, and epoxy coating options. Applied post-fabrication for full coverage and durability.</div></div>
+          <div class="svc"><div class="svc-title">Delivery & installation</div><div class="svc-desc">We coordinate delivery and installation directly with your site team across the UAE.</div></div>
+        </div>
+        <div class="parent-row">
+          <div><div class="pr-lbl">Parent company</div><div class="pr-val">ABT Steel Contracting LLC</div></div>
+          <div class="pr-div"></div>
+          <div><div class="pr-lbl">Phone</div><div class="pr-val">+971 4 341 5464</div><div class="pr-val" style="margin-top:3px;font-size:12px;color:rgba(247,245,240,.5)">+971 52 997 2969</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="section" id="how-it-works">
+  <div class="eyebrow muted">Process</div>
+  <h2>How it works</h2>
+  <div class="hiw-grid">
+    <div class="hiw-item"><div class="hiw-n">01</div><div class="hiw-icon">⚙️</div><div class="hiw-title">You Configure</div><div class="hiw-body">Select your length, material, cage option, and coating finish. Get an instant price estimate.</div></div>
+    <div class="hiw-item"><div class="hiw-n">02</div><div class="hiw-icon">💳</div><div class="hiw-title">You Pay Online</div><div class="hiw-body">Secure checkout via card, Apple Pay, or Google Pay. Payment handled safely online.</div></div>
+    <div class="hiw-item"><div class="hiw-n">03</div><div class="hiw-icon">🔧</div><div class="hiw-title">We Produce</div><div class="hiw-body">Production begins immediately after your payment is confirmed. Your ladder enters the build queue.</div></div>
+    <div class="hiw-item"><div class="hiw-n">04</div><div class="hiw-icon">🚚</div><div class="hiw-title">We Deliver</div><div class="hiw-body">We contact you to arrange delivery and installation at your site across the UAE.</div></div>
+  </div>
+</div>
+
+<!-- CONFIGURATOR -->
+<div class="config-wrap" id="configurator">
+  <div class="section">
+    <div class="eyebrow muted">Configure & order</div>
+    <h2>Build your ladder</h2>
+    <div class="config-layout" style="margin-top:28px">
+      <div class="config-col">
+
+        <div class="cc">
+          <div class="cc-lbl">Length</div>
+          <div class="len-big"><span class="len-num" id="len-display">3.0</span><span class="len-unit">m</span></div>
+          <div class="len-note">Width: 0.6 m (standard fixed)</div>
+          <input type="range" min="1" max="20" step="0.5" value="3" id="len-slider" oninput="calc()">
+          <div class="len-marks"><span>1m</span><span>5m</span><span>10m</span><span>15m</span><span>20m</span></div>
+        </div>
+
+        <div class="cc">
+          <div class="cc-lbl">Material</div>
+          <div class="opt-grid" id="mat-grid">
+            <div class="opt-item active" data-mat="galv" onclick="pickMat(this)"><div class="opt-radio"></div><div class="opt-name">Galvanized MS</div><div class="opt-sub">200 kg load</div><div class="opt-price">AED 578/m</div></div>
+            <div class="opt-item" data-mat="ss" onclick="pickMat(this)"><div class="opt-radio"></div><div class="opt-name">Stainless Steel SS316</div><div class="opt-sub">200 kg load</div><div class="opt-price">AED 770/m</div></div>
+            <div class="opt-item" data-mat="al_ld" onclick="pickMat(this)"><div class="opt-radio"></div><div class="opt-name">Aluminium (LD)</div><div class="opt-sub">120 kg · No cage</div><div class="opt-price">AED 413/m</div></div>
+            <div class="opt-item" data-mat="al_hd" onclick="pickMat(this)"><div class="opt-radio"></div><div class="opt-name">Aluminium (HD)</div><div class="opt-sub">200 kg load</div><div class="opt-price">AED 660/m</div></div>
+          </div>
+        </div>
+
+        <div class="cc">
+          <div class="cc-lbl">Safety cage</div>
+          <div class="tog-row">
+            <div><div class="tog-name">Include safety cage</div><div class="tog-sub">Always fabricated 2m shorter than ladder</div></div>
+            <label class="tog-sw"><input type="checkbox" id="cage-tog" onchange="calc()"><div class="tog-track"></div><div class="tog-thumb"></div></label>
+          </div>
+          <div class="cage-note" id="cage-note"></div>
+          <p id="no-cage-note" class="hidden" style="font-size:12px;color:var(--warn);margin-top:10px">Not available for Aluminium (LD)</p>
+        </div>
+
+        <div class="cc">
+          <div class="cc-lbl">Coating / finish</div>
+          <div class="opt-grid" id="coat-grid">
+            <div class="opt-item active" data-coat="raw" onclick="pickCoat(this)"><div class="opt-radio"></div><div class="opt-name">Raw – no finish</div><div class="opt-price">Included</div></div>
+            <div class="opt-item" data-coat="powder" onclick="pickCoat(this)"><div class="opt-radio"></div><div class="opt-name">Powdercoated</div><div class="opt-price">+ AED 138/m</div></div>
+            <div class="opt-item" data-coat="epoxy" onclick="pickCoat(this)"><div class="opt-radio"></div><div class="opt-name">Epoxy coated</div><div class="opt-price">+ AED 121/m</div></div>
+          </div>
+          <div id="ral-block" style="display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--paper-3)">
+            <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:10px">Powdercoat Colour (RAL)</div>
+            <div style="display:flex;align-items:center;gap:8px">
+              <div style="padding:10px 13px;background:var(--paper-2);border:1.5px solid var(--paper-3);border-radius:var(--r) 0 0 var(--r);font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;border-right:none">RAL</div>
+              <input id="ral-number" type="text" value="9010" maxlength="5" placeholder="9010"
+                style="width:80px;padding:10px 12px;border:1.5px solid var(--paper-3);border-radius:0 var(--r) var(--r) 0;font-family:'Geist Mono',monospace;font-size:16px;font-weight:600;color:var(--ink);background:var(--paper);outline:none;transition:border .12s;text-align:center"
+                oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,5);updateRalPreview()"
+                onfocus="this.style.borderColor='var(--ink)'" onblur="this.style.borderColor='var(--paper-3)'">
+              <div id="ral-preview" style="width:42px;height:42px;border-radius:var(--r);background:#f1ece1;border:1.5px solid var(--paper-3);flex-shrink:0;transition:background .3s;box-shadow:0 1px 4px rgba(0,0,0,.08)"></div>
+              <div id="ral-name" style="font-size:12px;color:var(--steel);flex:1;line-height:1.4">White</div>
+            </div>
+            <div style="font-size:12px;color:var(--steel-2);margin-top:8px">Default RAL 9010 (White). Type any RAL number to change colour.</div>
+          </div>
+        </div>
+
+        <div class="cc">
+          <div class="cc-lbl">Add-ons</div>
+          <div class="tog-row">
+            <div>
+              <div class="tog-name">Verified Load Calculation Report</div>
+              <div class="tog-sub">Stamped engineering report — AED 500</div>
+            </div>
+            <label class="tog-sw"><input type="checkbox" id="load-report-tog" onchange="calc()"><div class="tog-track"></div><div class="tog-thumb"></div></label>
+          </div>
+          <div style="margin-top:10px;padding:10px 14px;background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r);font-size:12px;color:var(--steel);line-height:1.65">
+            A certified structural load calculation document prepared by our engineers. Required for building permit submissions and insurance purposes.
+          </div>
+        </div>
+
+        <div class="cc">
+          <div class="cc-lbl">Delivery</div>
+          <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:10px">Select emirate</div>
+          <div style="display:flex;flex-direction:column;gap:8px" id="deliv-opts">
+            <div class="opt-item" data-deliv="none" onclick="pickDeliv(this)" style="padding:11px 14px">
+              <div class="opt-radio"></div><div class="opt-name">Pickup from warehouse</div><div class="opt-price">Free</div>
+            </div>
+            <div class="opt-item" data-deliv="dubai_sharjah" onclick="pickDeliv(this)" style="padding:11px 14px">
+              <div class="opt-radio"></div><div class="opt-name">Dubai / Sharjah delivery</div><div class="opt-price" id="p-dubai">AED 400</div>
+            </div>
+            <div class="opt-item" data-deliv="other_emirate" onclick="pickDeliv(this)" style="padding:11px 14px">
+              <div class="opt-radio"></div><div class="opt-name">Other emirates delivery</div><div class="opt-price" id="p-other">AED 700</div>
+            </div>
+          </div>
+          <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--paper-3)">
+            <div class="tog-row">
+              <div><div class="tog-name">Include installation</div><div class="tog-sub" id="install-sub">+ AED 1,000 — install at site</div></div>
+              <label class="tog-sw"><input type="checkbox" id="install-tog" onchange="calc()"><div class="tog-track"></div><div class="tog-thumb"></div></label>
+            </div>
+          </div>
+        </div>
+
+            </div>
+
+      <div class="price-sticky">
+        <div class="price-card">
+          <div class="pc-lbl">Your estimate</div>
+          <div class="pc-line"><span class="pc-ll" id="pl-mat">Galvanized MS (3.0m)</span><span class="pc-lv" id="pv-mat">AED 1,575</span></div>
+          <div class="pc-line hidden" id="pl-cage-row"><span class="pc-ll" id="pl-cage">Cage</span><span class="pc-lv" id="pv-cage">AED 0</span></div>
+          <div class="pc-line hidden" id="pl-coat-row"><span class="pc-ll" id="pl-coat">Coating</span><span class="pc-lv" id="pv-coat">AED 0</span></div>
+          <div class="pc-line hidden" id="pl-del-row"><span class="pc-ll">Delivery</span><span class="pc-lv" id="pv-del">AED 400</span></div>
+          <div class="pc-line hidden" id="pl-install-row"><span class="pc-ll">Installation</span><span class="pc-lv" id="pv-install">AED 1,000</span></div>
+          <div class="pc-line hidden" id="pl-report-row"><span class="pc-ll">Load calc. report</span><span class="pc-lv">AED 500</span></div>
+          <div class="pc-divider"></div>
+          <div class="pc-sub" style="display:flex;justify-content:space-between;padding:3px 0"><span class="pc-ll" style="font-size:12px;color:rgba(255,255,255,.3)">Subtotal</span><span class="pc-lv" style="font-size:12px;color:rgba(255,255,255,.35)" id="pv-sub">AED 1,737</span></div>
+          <div class="pc-sub" style="display:flex;justify-content:space-between;padding:3px 0"><span class="pc-ll" style="font-size:12px;color:rgba(255,255,255,.3)">VAT (5%)</span><span class="pc-lv" style="font-size:12px;color:rgba(255,255,255,.35)" id="pv-vat">AED 87</span></div>
+          <div class="pc-divider"></div>
+          <div class="pc-total"><span class="pc-tl">Total (inc. VAT)</span><span class="pc-tv"><span class="pc-tcu">AED</span><span id="pv-total">1,824</span></span></div>
+          <button class="order-btn" onclick="openModal()">Order &amp; Pay Online</button>
+          <p class="pc-note">Secure online payment. Production begins immediately after payment is confirmed.</p>
+          <div class="stripe-badge">🔒 SSL encrypted · secure online checkout</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- MAP -->
+<div style="background:var(--paper-2);border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3)">
+  <div class="section" style="padding-bottom:0">
+    <div class="eyebrow muted">Find us</div>
+    <h2 style="margin-bottom:24px">Our location</h2>
+    <div class="map-grid" style="padding-bottom:clamp(48px,7vw,88px)">
+      <div>
+        <p style="font-size:15px;color:var(--steel);line-height:1.8;text-align:justify;margin-bottom:20px">Our fabrication workshop and offices are based in Dubai, UAE. We serve clients across all Emirates — from Abu Dhabi to Fujairah — with delivery and installation coordinated directly with your site team.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">📍</span>
+            <div>
+              <div style="font-size:14px;font-weight:500;color:var(--ink);margin-bottom:2px">ABT Steel Contracting LLC</div>
+              <div style="font-size:13px;color:var(--steel)">Dubai, United Arab Emirates</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">📞</span>
+            <div>
+              <a href="tel:+97143415464" style="font-size:13px;color:var(--ink);text-decoration:none;display:block">+971 4 341 5464</a>
+              <a href="tel:+971529972969" style="font-size:13px;color:var(--ink);text-decoration:none;display:block;margin-top:2px">+971 52 997 2969</a>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">✉️</span>
+            <a href="mailto:contact@albesharaengineering.com" style="font-size:13px;color:var(--ink);text-decoration:none">contact@albesharaengineering.com</a>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA" target="_blank" rel="noopener"
+          style="display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:11px 20px;background:var(--ink);color:var(--paper);border-radius:var(--r);font-size:14px;font-weight:500;text-decoration:none;transition:background .15s"
+          onmouseover="this.style.background='#1e1e1c'" onmouseout="this.style.background='var(--ink)'">
+          📍 Open in Google Maps
+        </a>
+      </div>
+      <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--paper-3);box-shadow:var(--sh)">
+        <div style="position:relative;height:320px;background:#e8e4dc;overflow:hidden;cursor:pointer" onclick="window.open('https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA','_blank')" title="Click to open in Google Maps">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=55.185728,25.079035,55.285728,25.159035&layer=mapnik&marker=25.119035,55.235728"
+            width="100%" height="360" style="border:0;display:block;margin-top:-20px" loading="lazy">
+          </iframe>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none">
+            <div style="background:white;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:500;color:#0c0c0b;box-shadow:0 2px 12px rgba(0,0,0,.2);display:flex;align-items:center;gap:6px">
+              📍 Click to open in Google Maps
+            </div>
+          </div>
+        </div>
+        <div style="padding:14px 16px;background:var(--paper);border-top:1px solid var(--paper-3);display:flex;align-items:center;justify-content:space-between">
+          <span style="font-size:13px;color:var(--steel)">Dubai, United Arab Emirates</span>
+          <a href="https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA" target="_blank" rel="noopener" style="font-size:12px;font-weight:500;color:var(--ink);text-decoration:none">View on Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer-wrap">
+  <div class="footer-main">
+    <div>
+      <div class="f-logo">Custom<em>Ladders</em></div>
+      <div class="f-by">by ABT Steel Contracting LLC</div>
+      <div class="f-desc">Industrial access ladders manufactured to specification. Serving the UAE construction and industrial sector.</div>
+    </div>
+    <div>
+      <div class="f-col-h">Contact</div>
+      <a href="mailto:contact@albesharaengineering.com" class="f-link">contact@albesharaengineering.com</a>
+      <a href="tel:+97143415464" class="f-link">+971 4 341 5464</a>
+      <a href="tel:+971529972969" class="f-link">+971 52 997 2969</a>
+      <span class="f-link">Dubai, UAE</span>
+    </div>
+    <div>
+      <div class="f-col-h">Navigate</div>
+      <a href="#about" class="f-link">About ABT</a>
+      <a href="#how-it-works" class="f-link">How it works</a>
+      <a href="#configurator" class="f-link">Configure a ladder</a>
+<a href="/track" class="f-link">Track your order</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="f-copy">© 2026 ABT Steel Contracting LLC. All rights reserved.</span>
+    <span class="f-copy">Secure online payments</span>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="bgClose(event)">
+  <div class="modal" id="modal">
+    <div class="modal-handle"></div>
+
+    <div class="modal-header">
+      <div class="modal-steps">
+        <div class="ms-node"><div class="ms-dot active" id="sd1">1</div><span class="ms-lbl active" id="sl1">Details</span></div>
+        <div class="ms-conn"></div>
+        <div class="ms-node"><div class="ms-dot" id="sd2">2</div><span class="ms-lbl" id="sl2">Review & Pay</span></div>
+      </div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+
+    <!-- STEP 1 -->
+    <div id="ms1" style="display:flex;flex-direction:column;flex:1;min-height:0">
+      <div class="modal-body">
+        <div class="modal-h">Your details</div>
+        <div class="modal-sub">We'll attach this to your order and send a confirmation email.</div>
+        <div class="order-box" id="s1-box"></div>
+        <div class="form-row">
+          <div class="field"><label>First name *</label><input id="f-fn" type="text" placeholder="Ahmed" autocomplete="given-name"></div>
+          <div class="field"><label>Last name *</label><input id="f-ln" type="text" placeholder="Al Mansouri" autocomplete="family-name"></div>
+        </div>
+        <div class="field"><label>Email address *</label><input id="f-em" type="email" placeholder="you@example.com" autocomplete="email"></div>
+        <div class="field">
+          <label>Phone / WhatsApp *</label>
+          <div class="phone-wrap" id="pw">
+            <span class="phone-pre">+971</span>
+            <input id="f-ph" type="tel" placeholder="50 000 0000" maxlength="12"
+              oninput="fmtPhone(this)" onkeydown="phoneKey(event)"
+              onfocus="document.getElementById('pw').style.borderColor='var(--ink)'"
+              onblur="document.getElementById('pw').style.borderColor='var(--paper-3)'">
+          </div>
+        </div>
+        <div class="field"><label>Delivery address *</label><input id="f-ad" type="text" placeholder="Building, street, emirate" autocomplete="street-address"></div>
+        <div class="field"><label>Notes <span style="color:var(--steel-2);font-weight:400">(optional)</span></label><input id="f-nt" type="text" placeholder="Special requirements or site instructions"></div>
+        <div class="field-err" id="err1"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-back" onclick="closeModal()">Cancel</button>
+        <button class="btn-go" onclick="toStep2()">Review & pay →</button>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="ms2" style="display:none;flex-direction:column;flex:1;min-height:0">
+      <div class="modal-body">
+        <div class="modal-h">Review &amp; pay</div>
+        <div class="modal-sub">Confirm your order and choose how you'd like to pay.</div>
+        <div class="order-box" id="s2-box"></div>
+
+        <!-- Payment method selector -->
+        <div style="margin-bottom:16px">
+          <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:10px">Payment method</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <div id="opt-online" onclick="pickPayment('online')" style="padding:14px;border:1.5px solid var(--ink);border-radius:var(--r);cursor:pointer;background:var(--ink);transition:all .15s;user-select:none">
+              <div style="font-size:18px;margin-bottom:8px">&#x1F4B3;</div>
+              <div class="pm-title" style="font-size:13px;font-weight:500;color:#fff;margin-bottom:3px">Pay Online</div>
+              <div class="pm-sub" style="font-size:11px;color:rgba(255,255,255,.5)">Card, Apple Pay, Google Pay</div>
+            </div>
+            <div id="opt-bank" onclick="pickPayment('bank')" style="padding:14px;border:1.5px solid var(--paper-3);border-radius:var(--r);cursor:pointer;background:var(--paper);transition:all .15s;user-select:none">
+              <div style="font-size:18px;margin-bottom:8px">&#x1F3E6;</div>
+              <div class="pm-title" style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Bank Transfer</div>
+              <div class="pm-sub" style="font-size:11px;color:var(--steel)">UAE bank transfer / IBAN</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Online payment panel -->
+        <div id="panel-online">
+          <div style="background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r);padding:13px 15px;font-size:13px;color:var(--steel);line-height:1.6">
+            <strong style="color:var(--ink);display:block;margin-bottom:4px">&#x1F512; Secure online payment</strong>
+            You'll be redirected to our secure checkout. Pay by card, Apple Pay, or Google Pay. We never see your payment details.
+          </div>
+        </div>
+
+        <!-- Bank transfer panel -->
+        <div id="panel-bank" style="display:none">
+
+          <!-- Order ref highlight -->
+          <div id="bank-ref-box" style="background:var(--ink);border-radius:var(--r);padding:14px 16px;margin-bottom:12px">
+            <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:8px">Use this as your payment reference</div>
+            <div style="font-family:'Geist Mono',monospace;font-size:18px;font-weight:600;color:var(--gold-3);letter-spacing:0.06em" id="bank-ref-display">Loading...</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.35);margin-top:5px">Enter this exact reference when making your transfer so we can match your payment</div>
+          </div>
+
+          <!-- Bank details from ENV -->
+          <div style="background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r);padding:14px 16px;margin-bottom:12px">
+            <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:12px">Bank details</div>
+            <div id="bank-details-list" style="font-size:13px;display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">Account title</span><span class="bd-val" style="font-weight:600;text-align:right;color:var(--ink)">Loading...</span></div>
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">IBAN</span><span class="bd-iban" style="font-family:'Geist Mono',monospace;font-size:12px;font-weight:600;color:var(--ink)">Loading...</span></div>
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">Account no.</span><span class="bd-accno" style="font-family:'Geist Mono',monospace;font-size:12px;font-weight:600;color:var(--ink)">Loading...</span></div>
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">BIC / SWIFT</span><span class="bd-swift" style="font-family:'Geist Mono',monospace;font-size:12px;font-weight:600;color:var(--ink)">Loading...</span></div>
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">Bank</span><span class="bd-bank" style="font-weight:500;text-align:right;color:var(--ink)">Loading...</span></div>
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span style="color:var(--steel);flex-shrink:0">Amount</span><span class="bd-amount" style="font-weight:700;color:var(--ink);font-size:14px">AED —</span></div>
+            </div>
+          </div>
+
+          <div style="padding:10px 14px;background:#f0fdf4;border:1px solid rgba(21,128,61,.2);border-radius:var(--r);font-size:12px;color:#15803d;margin-bottom:12px;line-height:1.6">
+            ✅ Your order will remain <strong>pending</strong> until we confirm receipt of funds. You'll receive a confirmation email once payment is verified and fabrication begins.
+          </div>
+
+          <!-- Optional: their bank ref -->
+          <div class="field">
+            <label>Your bank transfer reference <span style="color:var(--steel-2);font-weight:400">(optional)</span></label>
+            <input id="f-bankref" type="text" placeholder="e.g. your bank receipt or reference number">
+          </div>
+
+          <!-- Screenshot upload -->
+          <div class="field">
+            <label>Proof of payment <span style="color:var(--steel-2);font-weight:400">(optional — PNG, JPEG, PDF)</span></label>
+            <div id="upload-area" style="border:2px dashed var(--paper-3);border-radius:var(--r);padding:18px;text-align:center;cursor:pointer;background:var(--paper-2);transition:border-color .15s"
+              onclick="document.getElementById('f-screenshot').click()"
+              ondragover="event.preventDefault();this.style.borderColor='var(--ink)'"
+              ondragleave="this.style.borderColor='var(--paper-3)'"
+              ondrop="handleDrop(event)">
+              <div style="font-size:22px;margin-bottom:6px">&#x1F4F7;</div>
+              <div style="font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px">Upload screenshot or receipt</div>
+              <div id="upload-name" style="font-size:12px;color:var(--steel-2)">PNG, JPEG, PDF — tap or drag to upload</div>
+            </div>
+            <input id="f-screenshot" type="file" accept="image/png,image/jpeg,image/jpg,image/webp,application/pdf" style="display:none" onchange="handleFileSelect(this)">
+          </div>
+
+          <div style="padding:10px 14px;background:var(--warn-bg);border:1px solid rgba(146,64,14,.15);border-radius:var(--r);font-size:12px;color:var(--warn);line-height:1.65">
+            &#x26A0;&#xFE0F; ABT Steel Contracting LLC is not responsible for transfers made with incorrect beneficiary details. Please verify all details with your bank before proceeding.
+          </div>
+        </div>
+
+        <div class="field-err" id="err2"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-back" onclick="toStep1()">&#x2190; Back</button>
+        <button class="btn-go" id="pay-btn" onclick="goToStripe()">Pay Online &#x2192;</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+<script>
+// Pricing loaded from API — always up to date with admin settings
+let PRICING = null;
+
+async function loadPricing() {
+  if (PRICING) return PRICING;
+  try {
+    const r = await fetch('/api/pricing');
+    PRICING  = await r.json();
+  } catch(e) {
+    // fallback
+    PRICING = {
+      materials:{
+        galv:{name:'Galvanized MS',rate:578,cage:468,load:'200 kg'},
+        ss:{name:'Stainless Steel SS316',rate:770,cage:743,load:'200 kg'},
+        al_ld:{name:'Aluminium (LD)',rate:413,cage:null,load:'120 kg'},
+        al_hd:{name:'Aluminium (HD)',rate:660,cage:468,load:'200 kg'}
+      },
+      coatings:{raw:{name:'Raw – no finish',rate:0},powder:{name:'Powdercoated',rate:138},epoxy:{name:'Epoxy coated',rate:121}},
+      delivery:{dubai_sharjah:400,other_emirate:700,installation:1000},
+      vat_rate:0.05
+    };
+  }
+  return PRICING;
+}
+
+// Sync fallback for initial render
+const MATS_FALLBACK={
+  galv:{name:'Galvanized MS',rate:578,cage:468,load:'200 kg'},
+  ss:{name:'Stainless Steel SS316',rate:770,cage:743,load:'200 kg'},
+  al_ld:{name:'Aluminium (LD)',rate:413,cage:null,load:'120 kg'},
+  al_hd:{name:'Aluminium (HD)',rate:660,cage:468,load:'200 kg'}
+};
+const COATS_FALLBACK={raw:0,powder:138,epoxy:121};
+const CNAMES={raw:'Raw – no finish',powder:'Powdercoated',epoxy:'Epoxy coated'};
+
+function getMats(){ return PRICING ? PRICING.materials : MATS_FALLBACK; }
+function getCoatRate(coat){ return PRICING ? (PRICING.coatings[coat]?.rate||0) : COATS_FALLBACK[coat]||0; }
+function getDelivRates(){ return PRICING ? PRICING.delivery : {dubai_sharjah:400,other_emirate:700,installation:1000}; }
+function getVAT(){ return PRICING ? PRICING.vat_rate : 0.05; }
+
+// ── State ──
+let cMat='galv', cCoat='raw', cDeliv='none';
+const $=id=>document.getElementById(id);
+
+function getLen(){return parseFloat($('len-slider').value)}
+function hasCage(){
+  const mats=getMats();
+  const m=mats[cMat];
+  return !!($('cage-tog')&&$('cage-tog').checked&&m&&m.cage!==null);
+}
+function cageLen(){return Math.max(0,getLen()-2)}
+function hasInstall(){return !!($('install-tog')&&$('install-tog').checked);}
+
+function getSubtotal(){
+  const L=getLen();
+  const M=(getMats()[cMat])||{rate:578,cage:468};
+  const dr=getDelivRates();
+  const delivAmt=cDeliv==='none'?0:(dr[cDeliv]||0);
+  const installAmt=hasInstall()?(dr.installation||1000):0;
+  const reportAmt=hasReport()?500:0;
+  return Math.round(M.rate*L)+(hasCage()?Math.round((M.cage||0)*cageLen()):0)+Math.round(getCoatRate(cCoat)*L)+delivAmt+installAmt+reportAmt;
+}
+function getVATAmt(){return Math.round(getSubtotal()*getVAT());}
+function getTotal(){return getSubtotal()+getVATAmt();}
+
+
+function calc(){
+  const L=getLen(),mats=getMats(),M=mats[cMat]||{name:'',cage:null};
+  const cage=hasCage(),cL=cageLen();
+  if($('len-display')) $('len-display').textContent=L.toFixed(1);
+
+  const mC=Math.round(M.rate*L);
+  const cC=cage?Math.round((M.cage||0)*cL):0;
+  const oC=Math.round(getCoatRate(cCoat)*L);
+  const dr=getDelivRates();
+  const delivAmt=cDeliv==='none'?0:(dr[cDeliv]||0);
+  const installAmt=hasInstall()?(dr.installation||1000):0;
+
+  if($('pl-mat'))  $('pl-mat').textContent=M.name+' ('+L.toFixed(1)+'m)';
+  if($('pv-mat'))  $('pv-mat').textContent='AED '+mC.toLocaleString();
+
+  const cRow=$('pl-cage-row');
+  if(cRow){if(cage){cRow.classList.remove('hidden');if($('pl-cage'))$('pl-cage').textContent='Cage ('+cL.toFixed(1)+'m)';if($('pv-cage'))$('pv-cage').textContent='AED '+cC.toLocaleString();}else cRow.classList.add('hidden');}
+
+  const oRow=$('pl-coat-row');
+  if(oRow){if(cCoat!=='raw'){oRow.classList.remove('hidden');if($('pl-coat'))$('pl-coat').textContent=CNAMES[cCoat];if($('pv-coat'))$('pv-coat').textContent='AED '+oC.toLocaleString();}else oRow.classList.add('hidden');}
+
+  const dRow=$('pl-del-row');
+  if(dRow){if(cDeliv!=='none'){dRow.classList.remove('hidden');if($('pv-del'))$('pv-del').textContent='AED '+delivAmt.toLocaleString();}else dRow.classList.add('hidden');}
+
+  const iRow=$('pl-install-row');
+  if(iRow){if(hasInstall()){iRow.classList.remove('hidden');if($('pv-install'))$('pv-install').textContent='AED '+installAmt.toLocaleString();}else iRow.classList.add('hidden');}
+  const rRow=$('pl-report-row');
+  if(rRow){if(hasReport())rRow.classList.remove('hidden');else rRow.classList.add('hidden');}
+
+  const sub=getSubtotal(),vat=getVATAmt(),total=getTotal();
+  if($('pv-sub'))   $('pv-sub').textContent='AED '+sub.toLocaleString('en-AE',{minimumFractionDigits:2});
+  if($('pv-vat'))   $('pv-vat').textContent='AED '+vat.toLocaleString('en-AE',{minimumFractionDigits:2});
+  if($('pv-total')) $('pv-total').textContent=total.toLocaleString('en-AE',{minimumFractionDigits:2});
+
+  // Cage note
+  const cn=$('cage-note');
+  if(cn){if(cage){cn.textContent='Cage: '+cL.toFixed(1)+'m (ladder '+L.toFixed(1)+'m − 2m). Billed at AED '+(M.cage||0)+'/m.';cn.classList.add('show');}else cn.classList.remove('show');}
+}
+
+function pickMat(el){
+  document.querySelectorAll('#mat-grid .opt-item').forEach(e=>e.classList.remove('active'));
+  el.classList.add('active'); cMat=el.dataset.mat;
+  const n=$('no-cage-note');
+  const mats=getMats();
+  const cageToggle=$('cage-tog');
+  const cageCard=cageToggle?cageToggle.closest('.cc'):null;
+  if(mats[cMat]&&mats[cMat].cage===null){
+    // C3: Disable cage entirely for Al LD
+    if(cageToggle){cageToggle.checked=false;cageToggle.disabled=true;}
+    if(cageCard){cageCard.style.opacity='0.45';cageCard.style.pointerEvents='none';}
+    if(n)n.classList.remove('hidden');
+  } else {
+    if(cageToggle){cageToggle.disabled=false;}
+    if(cageCard){cageCard.style.opacity='';cageCard.style.pointerEvents='';}
+    if(n)n.classList.add('hidden');
+  }
+  calc();
+}
+function pickCoat(el){
+  document.querySelectorAll('#coat-grid .opt-item').forEach(e=>e.classList.remove('active'));
+  el.classList.add('active'); cCoat=el.dataset.coat;
+  var rb=$('ral-block');
+  if(rb) rb.style.display=(cCoat==='powder')?'block':'none';
+  calc();
+}
+// RAL colour database — number → [hex, name]
+var RAL_DB = {
+  '1000':['#cdc99a','Green beige'],'1001':['#d4b57e','Beige'],'1002':['#d9a72a','Sand yellow'],
+  '1003':['#f9a12e','Signal yellow'],'1004':['#e49400','Golden yellow'],'1007':['#e98022','Daffodil yellow'],
+  '1013':['#ede8d5','Pearl white'],'1015':['#efead6','Light ivory'],'1016':['#f3ed2d','Sulfur yellow'],
+  '1018':['#f7dc6e','Zinc yellow'],'1021':['#f7b31d','Colza yellow'],'1023':['#f7c600','Traffic yellow'],
+  '2000':['#e87024','Yellow orange'],'2001':['#c63524','Red orange'],'2002':['#c73119','Vermilion'],
+  '2003':['#f47929','Pastel orange'],'2004':['#f44611','Pure orange'],'2008':['#f37034','Bright red orange'],
+  '3000':['#ab2524','Flame red'],'3001':['#a51f23','Signal red'],'3002':['#a51821','Carmine red'],
+  '3003':['#8c1c21','Ruby red'],'3005':['#5b1a1e','Wine red'],'3009':['#6c312a','Oxide red'],
+  '3016':['#b03629','Coral red'],'3018':['#cc283e','Strawberry red'],'3020':['#cc1519','Traffic red'],
+  '3027':['#b8193b','Raspberry red'],'3031':['#a1232a','Orient red'],
+  '4001':['#7b6c9b','Red lilac'],'4002':['#954061','Red violet'],'4003':['#d15b8f','Heather violet'],
+  '4004':['#641d3b','Claret violet'],'4005':['#7b79b7','Blue lilac'],'4006':['#952465','Traffic purple'],
+  '5000':['#35518e','Violet blue'],'5001':['#1a4570','Green blue'],'5002':['#20214f','Ultramarine blue'],
+  '5003':['#1f3a6e','Sapphire blue'],'5004':['#191c37','Black blue'],'5005':['#1562a4','Signal blue'],
+  '5007':['#41698c','Brilliant blue'],'5008':['#2c4258','Grey blue'],'5009':['#366585','Azure blue'],
+  '5010':['#1d4d8e','Gentian blue'],'5011':['#17213b','Steel blue'],'5012':['#3b83bd','Light blue'],
+  '5013':['#1b3467','Cobalt blue'],'5014':['#6c8aab','Pigeon blue'],'5015':['#2977b4','Sky blue'],
+  '5017':['#195fa0','Traffic blue'],'5018':['#31847e','Turquoise blue'],'5019':['#1b5d8b','Capri blue'],
+  '5020':['#13454c','Ocean blue'],'5021':['#1d7c70','Water blue'],'5022':['#1c2668','Night blue'],
+  '5023':['#5d7fa6','Distant blue'],'5024':['#6d9bb6','Pastel blue'],
+  '6000':['#3e6b53','Patina green'],'6001':['#336633','Emerald green'],'6002':['#2e5e2a','Leaf green'],
+  '6003':['#4e5f40','Olive green'],'6004':['#1a4443','Blue green'],'6005':['#214821','Moss green'],
+  '6007':['#2b3328','Bottle green'],'6008':['#34362b','Brown green'],'6009':['#26362b','Fir green'],
+  '6010':['#4e6438','Grass green'],'6011':['#648c5a','Reseda green'],'6012':['#2d3933','Black green'],
+  '6013':['#7c7c52','Reed green'],'6014':['#4a4330','Yellow olive'],'6015':['#3b3d36','Black olive'],
+  '6016':['#1e6040','Turquoise green'],'6017':['#5a8445','May green'],'6018':['#57a639','Yellow green'],
+  '6019':['#b5cea8','Pastel green'],'6020':['#31402d','Chrome green'],'6021':['#8aab7e','Pale green'],
+  '6022':['#3c3527','Olive drab'],'6024':['#24852c','Traffic green'],'6025':['#617848','Fern green'],
+  '6026':['#0e5c44','Opal green'],'6027':['#79c7ba','Light green'],'6028':['#2e5b44','Pine green'],
+  '6029':['#196630','Mint green'],'6032':['#2d8f4f','Signal green'],'6033':['#4ba08b','Mint turquoise'],
+  '6034':['#7fbfb3','Pastel turquoise'],
+  '7000':['#7e9198','Squirrel grey'],'7001':['#8c9ba2','Silver grey'],'7002':['#807e72','Olive grey'],
+  '7003':['#7a7d72','Moss grey'],'7004':['#9ea0a1','Signal grey'],'7005':['#6b7370','Mouse grey'],
+  '7006':['#7a7165','Beige grey'],'7008':['#7a6b50','Khaki grey'],'7009':['#5b6259','Green grey'],
+  '7010':['#565b56','Tarpaulin grey'],'7011':['#4d5a5f','Iron grey'],'7012':['#4c5b62','Basalt grey'],
+  '7013':['#4e4e43','Brown grey'],'7015':['#4c5058','Slate grey'],'7016':['#383e42','Anthracite grey'],
+  '7021':['#2d3234','Black grey'],'7022':['#3f4140','Umbra grey'],'7023':['#7e8480','Concrete grey'],
+  '7024':['#474b52','Graphite grey'],'7026':['#38454a','Granite grey'],'7030':['#9ba08e','Stone grey'],
+  '7031':['#5b6874','Blue grey'],'7032':['#c3c0ac','Pebble grey'],'7033':['#8a9190','Cement grey'],
+  '7034':['#91886e','Yellow grey'],'7035':['#cbd0cc','Light grey'],'7036':['#9e9a98','Platinum grey'],
+  '7037':['#7e8384','Dusty grey'],'7038':['#b0b2ad','Agate grey'],'7039':['#6b6b5e','Quartz grey'],
+  '7040':['#979da0','Window grey'],'7042':['#9aa0a4','Traffic grey A'],'7043':['#4e5054','Traffic grey B'],
+  '7044':['#c2bfb7','Silk grey'],'7045':['#8c9195','Telegrey 1'],'7046':['#7d8589','Telegrey 2'],
+  '7047':['#d0d2cb','Telegrey 4'],'7048':['#89867d','Pearl mouse grey'],
+  '8000':['#8a6e3e','Green brown'],'8001':['#9c6b33','Ochre brown'],'8002':['#7a4e3e','Signal brown'],
+  '8003':['#7b4b2d','Clay brown'],'8004':['#8c3e28','Copper brown'],'8007':['#6c4223','Fawn brown'],
+  '8008':['#6c4e2a','Olive brown'],'8009':['#5e3d27','Hazel brown'],'8010':['#4e2d1c','Tent brown'],
+  '8011':['#4a2c1c','Nut brown'],'8012':['#6b2922','Red brown'],'8014':['#3a2618','Sepia brown'],
+  '8015':['#5a2622','Chestnut brown'],'8016':['#4c2416','Mahogany brown'],'8017':['#44322d','Chocolate brown'],
+  '8019':['#3b3330','Grey brown'],'8022':['#211a18','Black brown'],'8023':['#a05a22','Orange brown'],
+  '8024':['#7b4e2d','Beige brown'],'8025':['#7b6249','Pale brown'],'8028':['#503a28','Terra brown'],
+  '9001':['#f4f0e4','Cream white'],'9002':['#e5e0d7','Grey white'],'9003':['#f4f4f4','Signal white'],
+  '9004':['#2b2d2e','Signal black'],'9005':['#0e0e10','Jet black'],'9006':['#a5a5a4','White aluminium'],
+  '9007':['#878681','Grey aluminium'],'9010':['#f1ece1','Pure white'],'9011':['#1a1a1f','Graphite black'],
+  '9016':['#f6f6f6','Traffic white'],'9017':['#1c1c1f','Traffic black'],'9018':['#d7d9d7','Papyrus white'],
+  '9022':['#9b9b9b','Pearl light grey'],'9023':['#7f8080','Pearl dark grey'],
+};
+
+function getRalCode(){
+  if(cCoat!=='powder')return '';
+  var num=$('ral-number');
+  return num && num.value.trim() ? 'RAL '+num.value.trim() : 'RAL 9010';
+}
+
+function updateRalPreview(){
+  var num=$('ral-number');
+  if(!num) return;
+  var code = num.value.trim() || '9010';
+  var data = RAL_DB[code];
+  var prev=$('ral-preview');
+  var nameEl=$('ral-name');
+  if(prev){
+    if(data){
+      prev.style.background=data[0];
+      prev.style.border='1.5px solid rgba(0,0,0,.1)';
+      if(nameEl) nameEl.textContent=data[1];
+    } else {
+      prev.style.background='var(--paper-2)';
+      prev.style.border='2px dashed var(--paper-3)';
+      if(nameEl) nameEl.textContent=code.length>=3?'Custom RAL code':'Enter RAL number';
+    }
+  }
+}
+function hasReport(){return !!($('load-report-tog')&&$('load-report-tog').checked);}
+function pickDeliv(el){
+  document.querySelectorAll('#deliv-opts .opt-item').forEach(e=>e.classList.remove('active'));
+  el.classList.add('active'); cDeliv=el.dataset.deliv; calc();
+}
+function toggleNav(){const d=$('nav-drawer'),b=$('burger'),o=d.classList.toggle('open');b.textContent=o?'✕':'☰';document.body.style.overflow=o?'hidden':'';}
+function closeNav(){if($('nav-drawer'))$('nav-drawer').classList.remove('open');if($('burger'))$('burger').textContent='☰';document.body.style.overflow='';}
+
+function fmtPhone(inp){let raw=inp.value.replace(/\D/g,'').replace(/^971/,'').replace(/^0/,'').slice(0,9);let fmt='';if(raw.length<=2)fmt=raw;else if(raw.length<=5)fmt=raw.slice(0,2)+' '+raw.slice(2);else fmt=raw.slice(0,2)+' '+raw.slice(2,5)+' '+raw.slice(5);inp.value=fmt;inp.dataset.raw=raw;}
+function phoneKey(e){if(e.key.length===1&&!/[0-9]/.test(e.key))e.preventDefault();}
+function getPhone(){const inp=$('f-ph');const raw=inp?inp.dataset.raw||inp.value.replace(/\D/g,'').replace(/^971/,'').replace(/^0/,''):'';return '+971'+raw;}
+
+function row(l,v){var d=document.createElement('div');d.className='ob-r';var sl=document.createElement('span');sl.className='ob-l';sl.textContent=l;var sv=document.createElement('span');sv.className='ob-v';sv.textContent=v;d.appendChild(sl);d.appendChild(sv);return d.outerHTML;}
+function totRow(l,v){var d=document.createElement('div');d.className='ob-total';var sl=document.createElement('span');sl.className='ob-l';sl.textContent=l;var sv=document.createElement('span');sv.className='ob-v';sv.textContent=v;d.appendChild(sl);d.appendChild(sv);return d.outerHTML;}
+
+function delivLabel(){if(cDeliv==='none')return 'Pickup from warehouse';if(cDeliv==='dubai_sharjah')return 'Dubai/Sharjah delivery';return 'Other emirate delivery';}
+
+function summaryHTML(){
+  const L=getLen(),mats=getMats(),M=mats[cMat]||{name:'',cage:null,load:''},cage=hasCage(),cL=cageLen();
+  return [
+    row('Material',M.name),
+    row('Dimensions',L.toFixed(1)+'m × 0.6m'),
+    row('Load capacity',M.load),
+    row('Safety cage',cage?'Yes ('+cL.toFixed(1)+'m)':'No'),
+    row('Coating',CNAMES[cCoat]+(cCoat==='powder'&&getRalCode()?' ('+getRalCode()+')':'')),
+    hasReport()?row('Load calc. report','AED 500'):'',
+
+    row('Delivery',delivLabel()),
+    row('Installation',hasInstall()?'Yes':'No'),
+    row('VAT (5%)','AED '+getVATAmt().toLocaleString()),
+    totRow('Total (inc. VAT)','AED '+getTotal().toLocaleString())
+  ].join('');
+}
+
+function genRef(){var t=Date.now().toString(36).toUpperCase();var r=Math.random().toString(36).slice(2,5).toUpperCase();return 'CLR-'+t+'-'+r;}
+let previewRef=null, screenshotFile=null;
+
+function openModal(){
+  previewRef=genRef();
+  var s1b=$('s1-box');if(s1b)s1b.innerHTML=summaryHTML();
+  $('modal-overlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  setStep(1);
+}
+function closeModal(){$('modal-overlay').classList.remove('open');document.body.style.overflow='';}
+function bgClose(e){if(e.target===$('modal-overlay'))closeModal();}
+
+function setStep(n){
+  var s1=$('ms1'),s2=$('ms2');
+  if(s1)s1.style.cssText=n===1?'display:flex;flex-direction:column;flex:1;min-height:0':'display:none';
+  if(s2)s2.style.cssText=n===2?'display:flex;flex-direction:column;flex:1;min-height:0':'display:none';
+  [1,2].forEach(function(i){
+    var dot=$('sd'+i),lbl=$('sl'+i);if(!dot)return;
+    if(i<n){dot.className='ms-dot done';dot.textContent='✓';if(lbl)lbl.className='ms-lbl';}
+    else if(i===n){dot.className='ms-dot active';dot.textContent=i;if(lbl)lbl.className='ms-lbl active';}
+    else{dot.className='ms-dot';dot.textContent=i;if(lbl)lbl.className='ms-lbl';}
+  });
+}
+function showErr(id,msg){var e=$(id);if(e){e.textContent=msg;e.style.display='block';}}
+function hideErr(id){var e=$(id);if(e)e.style.display='none';}
+
+function toStep2(){
+  var fn=$('f-fn').value.trim(),ln=$('f-ln').value.trim(),em=$('f-em').value.trim();
+  var phR=$('f-ph')?($('f-ph').dataset.raw||$('f-ph').value.replace(/\D/g,'').replace(/^971/,'').replace(/^0/,'')):'';
+  var ad=$('f-ad').value.trim();
+  hideErr('err1');
+  if(!fn||!ln||!em||!ad){showErr('err1','Please complete all required fields.');return;}
+  if(phR.length<7){showErr('err1','Please enter a valid UAE phone number.');return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){showErr('err1','Please enter a valid email address.');return;}
+  var nt=$('f-nt')?$('f-nt').value.trim():'';
+  var s2b=$('s2-box');
+  if(s2b){
+    s2b.innerHTML=summaryHTML();
+    var xdiv=document.createElement('div');
+    xdiv.style.cssText='margin-top:10px;padding-top:10px;border-top:1.5px solid var(--paper-3)';
+    xdiv.innerHTML=row('Name',fn+' '+ln)+row('Email',em)+row('Phone',getPhone())+row('Delivery address',ad)+(nt?row('Notes',nt):'');
+    s2b.appendChild(xdiv);
+  }
+  setStep(2);
+}
+function toStep1(){setStep(1);}
+
+let cPayment='online';
+let bankDetails=null;
+
+async function fetchBankDetails(){
+  // Bank details no longer served via public API endpoint
+  // Retrieved from checkout response after order is placed, or use defaults
+  if(bankDetails)return bankDetails;
+  bankDetails={
+    account_title: window.__BANK_TITLE__ || 'ABT STEEL CONTRACTING LLC',
+    iban:          window.__BANK_IBAN__  || 'AE530030010393487244001',
+    account_number:window.__BANK_ACCNO__|| '10393487244001',
+    bic_swift:     window.__BANK_SWIFT__ || 'ADCBAEAAXXX',
+    bank:          window.__BANK_NAME__  || 'ABU DHABI COMMERCIAL BANK',
+  };
+  return bankDetails;
+}
+
+function pickPayment(method){
+  cPayment=method;
+  var oEl=$('opt-online'),bEl=$('opt-bank'),btn=$('pay-btn');
+  if(method==='online'){
+    if(oEl){oEl.style.background='var(--ink)';oEl.style.borderColor='var(--ink)';oEl.querySelectorAll('.pm-title,.pm-sub').forEach(function(el,i){el.style.color=i===0?'#fff':'rgba(255,255,255,.5)';});}
+    if(bEl){bEl.style.background='var(--paper)';bEl.style.borderColor='var(--paper-3)';bEl.querySelectorAll('.pm-title,.pm-sub').forEach(function(el,i){el.style.color=i===0?'var(--ink)':'var(--steel)';});}
+    var po=$('panel-online'),pb=$('panel-bank');
+    if(po)po.style.display='block';if(pb)pb.style.display='none';
+    if(btn)btn.textContent='Pay Online →';
+  }else{
+    if(bEl){bEl.style.background='var(--ink)';bEl.style.borderColor='var(--ink)';bEl.querySelectorAll('.pm-title,.pm-sub').forEach(function(el,i){el.style.color=i===0?'#fff':'rgba(255,255,255,.5)';});}
+    if(oEl){oEl.style.background='var(--paper)';oEl.style.borderColor='var(--paper-3)';oEl.querySelectorAll('.pm-title,.pm-sub').forEach(function(el,i){el.style.color=i===0?'var(--ink)':'var(--steel)';});}
+    var po=$('panel-online'),pb=$('panel-bank');
+    if(po)po.style.display='none';if(pb)pb.style.display='block';
+    if(btn)btn.textContent='Place Order — Bank Transfer →';
+    populateBankPanel();
+  }
+}
+
+async function populateBankPanel(){
+  var bd=await fetchBankDetails();
+  var tot=getTotal();
+  var list=$('bank-details-list');
+  if(list){
+    var v=list.querySelector('.bd-val');if(v)v.textContent=bd.account_title;
+    var ib=list.querySelector('.bd-iban');if(ib)ib.textContent=bd.iban;
+    var ac=list.querySelector('.bd-accno');if(ac)ac.textContent=bd.account_number;
+    var sw=list.querySelector('.bd-swift');if(sw)sw.textContent=bd.bic_swift;
+    var bk=list.querySelector('.bd-bank');if(bk)bk.textContent=bd.bank;
+    var am=list.querySelector('.bd-amount');if(am)am.textContent='AED '+tot.toLocaleString('en-AE',{minimumFractionDigits:2});
+  }
+  var refEl=$('bank-ref-display');
+  if(refEl)refEl.textContent=previewRef||genRef();
+}
+
+function handleFileSelect(input){
+  if(input.files&&input.files[0]){
+    screenshotFile=input.files[0];
+    var nm=$('upload-name');if(nm)nm.textContent='✓ '+screenshotFile.name+' ('+(screenshotFile.size/1024).toFixed(0)+' KB)';
+    var ua=$('upload-area');if(ua){ua.style.borderColor='var(--green)';ua.style.background='var(--green-bg)';}
+  }
+}
+function handleDrop(event){
+  event.preventDefault();
+  var ua=$('upload-area');if(ua)ua.style.borderColor='var(--paper-3)';
+  var file=event.dataTransfer.files[0];
+  if(file){var ok=/\.(png|jpg|jpeg|webp|pdf)$/i.test(file.name);if(!ok){alert('Please upload a PNG, JPEG, or PDF file.');return;}
+    screenshotFile=file;var nm=$('upload-name');if(nm)nm.textContent='✓ '+file.name+' ('+(file.size/1024).toFixed(0)+' KB)';
+    if(ua){ua.style.borderColor='var(--green)';ua.style.background='var(--green-bg)';}
+  }
+}
+
+async function goToStripe(){
+  var isBankTransfer=cPayment==='bank';
+  var btn=$('pay-btn');
+  if(btn){btn.disabled=true;btn.textContent=isBankTransfer?'Placing order…':'Redirecting…';}
+  hideErr('err2');
+  try{
+    var fn=$('f-fn').value.trim(),ln=$('f-ln').value.trim(),em=$('f-em').value.trim();
+    var ad=$('f-ad').value.trim(),nt=$('f-nt')?$('f-nt').value.trim():'';
+    var brEl=$('f-bankref');
+
+    var fd=new FormData();
+    fd.append('first_name',fn);fd.append('last_name',ln);fd.append('email',em);
+    fd.append('phone',getPhone());fd.append('address',ad);fd.append('notes',nt);
+    fd.append('material',cMat);fd.append('length',getLen());
+    fd.append('cage',hasCage()?'true':'false');fd.append('coating',cCoat);
+    fd.append('ral_code',getRalCode());
+    fd.append('load_report',hasReport()?'true':'false');
+    fd.append('delivery_type',cDeliv);
+    fd.append('include_installation',hasInstall()?'true':'false');
+    fd.append('payment_method',cPayment);
+    fd.append('client_ref',previewRef||'');
+    if(brEl)fd.append('bank_ref',brEl.value.trim());
+    if(isBankTransfer&&screenshotFile)fd.append('screenshot',screenshotFile);
+
+    var res=await fetch('/api/checkout',{method:'POST',body:fd});
+    var data=await res.json();
+    if(data.url){
+      // If bank transfer, store returned bank details for display
+      if(data.bank_details){bankDetails=data.bank_details;}
+      window.location.href=data.url;
+    }
+    else{showErr('err2',data.error||'Something went wrong.');if(btn){btn.disabled=false;btn.textContent=isBankTransfer?'Place Order — Bank Transfer →':'Pay Online →';}}
+  }catch(e){
+    showErr('err2','Connection error. Please try again.');
+    if(btn){btn.disabled=false;btn.textContent=isBankTransfer?'Place Order — Bank Transfer →':'Pay Online →';}
+  }
+}
+
+// Init
+// RAL preview on input
+var ralInp=$('ral-number');
+if(ralInp){ralInp.addEventListener('input',function(){updateRalPreview();});}
+updateRalPreview();
+
+loadPricing().then(function(P){
+  // Update material prices
+  var mg=$('mat-grid');
+  if(mg)mg.querySelectorAll('.opt-item').forEach(function(el){
+    var k=el.dataset.mat;if(P.materials[k]){var p=el.querySelector('.opt-price');if(p)p.textContent='AED '+P.materials[k].rate+'/m';}
+  });
+  // Update coating prices
+  var cg=$('coat-grid');
+  if(cg)cg.querySelectorAll('.opt-item').forEach(function(el){
+    var k=el.dataset.coat;if(k&&k!=='raw'&&P.coatings[k]){var p=el.querySelector('.opt-price');if(p)p.textContent='+ AED '+P.coatings[k].rate+'/m';}
+  });
+  if($('p-dubai'))$('p-dubai').textContent='AED '+P.delivery.dubai_sharjah;
+  if($('p-other'))$('p-other').textContent='AED '+P.delivery.other_emirate;
+  if($('install-sub'))$('install-sub').textContent='+ AED '+P.delivery.installation+' — install at site';
+  calc();
+});
+calc();
+
+// ── Smooth page transitions ──
+document.querySelectorAll('a[href]').forEach(function(a){
+  var href=a.getAttribute('href');
+  if(!href||href.startsWith('#')||href.startsWith('mailto')||href.startsWith('tel')||href.startsWith('http')||a.target==='_blank')return;
+  a.addEventListener('click',function(e){
+    e.preventDefault();
+    document.body.classList.add('page-leaving');
+    setTimeout(function(){window.location.href=href;},200);
+  });
+});
+
+// ── Scroll reveal ──
+var revealEls = document.querySelectorAll('.about-wrap,.hiw-grid,.config-wrap');
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}
+    });
+  },{threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+}
+
+// ── Price card flash on change ──
+var lastTotal = 0;
+function flashIfChanged(){
+  var t=getTotal();
+  if(t!==lastTotal){
+    lastTotal=t;
+    var pc=document.querySelector('.pc-total');
+    if(pc){pc.classList.remove('flashing');void pc.offsetWidth;pc.classList.add('flashing');}
+  }
+}
+var origCalc=calc;
+calc=function(){origCalc();flashIfChanged();};
+</script>
+</body>
+</html>

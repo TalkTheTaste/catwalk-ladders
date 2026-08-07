@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catwalks &amp; Ladders — Industrial Access Systems by ABT Steel Contracting, Dubai</title>
+<meta name="description" content="Custom industrial ladders and catwalk systems manufactured to your exact specification. Galvanized steel, stainless steel, aluminium, GFRP and GI grating. Delivered across the UAE.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Catwalks &amp; Ladders — ABT Steel Contracting">
+<meta property="og:description" content="Custom industrial ladders and catwalk systems built to your exact specification. Delivered across the UAE.">
+<meta property="og:url" content="https://catwalk-ladders.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0C0C0B;--ink-2:#1E1E1C;
+  --paper:#F7F5F0;--paper-2:#EFECE5;--paper-3:#E0DDD6;
+  --gold:#C8960C;--gold-2:#E8B020;--gold-3:#F5D060;--gold-pale:#FAF0D0;
+  --steel:#6B7280;--steel-2:#9CA3AF;
+  --green:#15803D;--green-bg:#F0FDF4;
+  --red:#DC2626;--warn:#92400E;--warn-bg:#FFFBEB;
+  --r:10px;--r-lg:16px;--r-xl:22px;
+  --sh:0 2px 8px rgba(12,12,11,.06);
+  --sh-lg:0 8px 32px rgba(12,12,11,.1);
+  --sh-xl:0 24px 64px rgba(12,12,11,.2);
+}
+html{scroll-behavior:smooth}
+
+/* ── PAGE TRANSITIONS ── */
+body{opacity:1;transition:opacity .2s ease}
+body.page-leaving{opacity:0}
+.fade-in{animation:fadeInUp .5s ease both}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── MICRO ANIMATIONS ── */
+.hero-tag .tag-dot{animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* Stagger children */
+.hero-stats .hs{animation:fadeInUp .4s ease both}
+.hero-stats .hs:nth-child(1){animation-delay:.05s}
+.hero-stats .hs:nth-child(2){animation-delay:.1s}
+.hero-stats .hs:nth-child(3){animation-delay:.15s}
+.hero-stats .hs:nth-child(4){animation-delay:.2s}
+
+.hiw-item{animation:fadeInUp .4s ease both}
+.hiw-item:nth-child(1){animation-delay:.05s}
+.hiw-item:nth-child(2){animation-delay:.1s}
+.hiw-item:nth-child(3){animation-delay:.15s}
+.hiw-item:nth-child(4){animation-delay:.2s}
+
+/* Hover lifts */
+.opt-item{transition:all .15s cubic-bezier(.25,.8,.3,1)}
+.opt-item:not(.active):hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(12,12,11,.08)}
+.order-btn{transition:all .2s cubic-bezier(.25,.8,.3,1)}
+.order-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(200,150,12,.3)}
+.btn-dark{transition:all .15s cubic-bezier(.25,.8,.3,1)}
+.btn-dark:hover{transform:translateY(-1px)}
+
+/* Price card pulse on change */
+@keyframes priceFlash{0%{background:rgba(200,150,12,.08)}100%{background:transparent}}
+.pc-total.flashing .pc-tv{animation:priceFlash .4s ease}
+
+/* Smooth modal */
+.modal-overlay{transition:opacity .2s ease}
+.modal-overlay:not(.open){opacity:0;pointer-events:none}
+
+/* Scroll-reveal for sections */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+body{font-family:'Geist',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:900;
+  background:rgba(247,245,240,.96);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--paper-3);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:60px;padding:0 clamp(16px,4vw,48px);
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-main{font-family:'Instrument Serif',serif;font-size:21px;color:var(--ink);letter-spacing:-0.02em;line-height:1}
+.brand-main em{color:var(--gold);font-style:normal}
+.brand-sep{width:1px;height:28px;background:var(--paper-3)}
+.brand-sub{display:flex;flex-direction:column}
+.brand-by{font-size:9px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);line-height:1;margin-bottom:2px}
+.brand-name{font-size:11px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink);line-height:1}
+.nav-desktop{display:flex;align-items:center;gap:4px}
+.nav-link{font-size:14px;color:var(--steel);text-decoration:none;padding:7px 12px;border-radius:8px;transition:all .15s;white-space:nowrap}
+.nav-link:hover{color:var(--ink);background:var(--paper-2)}
+.nav-cta{background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:8px;font-size:14px;font-weight:500;text-decoration:none;transition:all .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--ink-2)}
+.burger{display:none;background:none;border:1px solid var(--paper-3);border-radius:8px;cursor:pointer;padding:7px 10px;font-size:18px;color:var(--ink);line-height:1;transition:all .15s}
+.burger:hover{background:var(--paper-2)}
+
+/* Mobile nav drawer */
+.nav-drawer{
+  display:none;
+  position:fixed;top:60px;left:0;right:0;bottom:0;
+  background:var(--paper);
+  z-index:800;
+  flex-direction:column;
+  padding:20px clamp(16px,4vw,48px);
+  gap:6px;
+  border-top:1px solid var(--paper-3);
+  overflow-y:auto;
+}
+.nav-drawer.open{display:flex}
+.drawer-link{
+  display:block;font-size:16px;font-weight:400;color:var(--ink);
+  text-decoration:none;padding:14px 16px;border-radius:var(--r);
+  transition:background .12s;
+}
+.drawer-link:hover{background:var(--paper-2)}
+.drawer-cta{
+  display:block;text-align:center;
+  background:var(--ink);color:var(--paper);
+  padding:14px 16px;border-radius:var(--r);
+  font-size:16px;font-weight:500;text-decoration:none;margin-top:8px;
+}
+@media(max-width:700px){
+  .nav-desktop{display:none}
+  .burger{display:block}
+}
+
+/* ── HERO ── */
+.hero{
+  max-width:1200px;margin:0 auto;
+  padding:clamp(48px,8vw,100px) clamp(16px,4vw,48px) clamp(40px,6vw,72px);
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:32px}}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--gold-pale);border:1px solid rgba(200,150,12,.25);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.tag-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.tag-txt{font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:'Instrument Serif',serif;font-size:clamp(38px,6.5vw,72px);font-weight:400;line-height:1.07;letter-spacing:-0.03em;margin-bottom:18px}
+h1 em{font-style:italic;color:var(--steel)}
+.hero-desc{font-size:clamp(15px,1.8vw,17px);color:var(--steel);font-weight:300;max-width:460px;margin-bottom:28px;line-height:1.75;text-align:justify}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-dark{background:var(--ink);color:var(--paper);padding:12px 24px;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;text-decoration:none;border:none;cursor:pointer;transition:all .15s}
+.btn-dark:hover{background:var(--ink-2);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);padding:12px 24px;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;text-decoration:none;border:1.5px solid var(--paper-3);cursor:pointer;transition:all .15s}
+.btn-ghost:hover{border-color:var(--ink);background:var(--paper-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--paper-3);border:1px solid var(--paper-3);border-radius:var(--r-lg);overflow:hidden;margin-top:36px}
+@media(max-width:480px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.hs{background:var(--paper);padding:16px 12px;text-align:center}
+.hs-v{font-family:'Instrument Serif',serif;font-size:24px;color:var(--ink);letter-spacing:-0.02em;line-height:1}
+.hs-l{font-size:11px;color:var(--steel-2);margin-top:4px}
+.hero-card{background:var(--ink);border-radius:var(--r-xl);padding:26px;box-shadow:var(--sh-xl);position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:rgba(200,150,12,.06);pointer-events:none}
+.hc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:16px}
+.hc-row{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.hc-row:last-of-type{border-bottom:none}
+.hc-name{font-size:13px;color:rgba(255,255,255,.75)}
+.hc-price{font-family:'Geist Mono',monospace;font-size:13px;color:var(--gold-3)}
+.hc-note{margin-top:16px;background:rgba(200,150,12,.1);border:1px solid rgba(200,150,12,.2);border-radius:var(--r);padding:12px 14px;font-size:12px;color:var(--gold-2);line-height:1.6}
+.hc-note strong{display:block;font-size:13px;color:var(--gold-3);margin-bottom:3px}
+
+/* ── SECTIONS ── */
+.section{max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,88px) clamp(16px,4vw,48px)}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px}
+.eyebrow.muted{color:var(--steel-2)}
+.eyebrow.gold{color:var(--gold)}
+h2{font-family:'Instrument Serif',serif;font-size:clamp(28px,3.5vw,46px);font-weight:400;line-height:1.15;letter-spacing:-0.02em}
+
+/* ── ABOUT ── */
+.about-wrap{background:var(--ink)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about-wrap h2{color:var(--paper);margin-bottom:20px}
+.about-wrap h2 em{font-style:italic;color:rgba(247,245,240,.4)}
+.about-p{font-size:15px;color:rgba(247,245,240,.55);line-height:1.8;font-weight:300;margin-bottom:16px;text-align:justify}
+.platform-note{margin-top:22px;padding:14px 16px;background:rgba(200,150,12,.08);border:1px solid rgba(200,150,12,.18);border-radius:var(--r);font-size:13px;color:var(--gold-2);line-height:1.6}
+.platform-note strong{color:var(--gold-3);display:block;margin-bottom:4px}
+.svc-list{display:flex;flex-direction:column;gap:1px;background:rgba(255,255,255,.05);border-radius:var(--r-lg);overflow:hidden}
+.svc{background:rgba(255,255,255,.04);padding:18px 20px}
+.svc-title{font-size:14px;font-weight:500;color:var(--paper);margin-bottom:4px}
+.svc-desc{font-size:13px;color:rgba(247,245,240,.38);line-height:1.6;text-align:justify}
+.parent-row{margin-top:18px;display:flex;align-items:center;gap:14px;padding:14px 18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:var(--r)}
+.pr-div{width:1px;height:32px;background:rgba(255,255,255,.1);flex-shrink:0}
+.pr-lbl{font-size:10px;color:rgba(247,245,240,.3);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:3px}
+.pr-val{font-size:13px;font-weight:500;color:var(--paper)}
+
+/* ── HOW IT WORKS ── */
+.hiw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--paper-3);border:1px solid var(--paper-3);border-radius:var(--r-xl);overflow:hidden;margin-top:32px}
+@media(max-width:680px){.hiw-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.hiw-grid{grid-template-columns:1fr}}
+.hiw-item{background:var(--paper);padding:24px 20px}
+.hiw-n{font-family:'Geist Mono',monospace;font-size:11px;color:var(--steel-2);margin-bottom:14px}
+.hiw-icon{font-size:24px;margin-bottom:12px;line-height:1}
+.hiw-title{font-size:15px;font-weight:500;margin-bottom:6px}
+.hiw-body{font-size:13px;color:var(--steel);line-height:1.7;text-align:justify}
+
+/* ── CONFIGURATOR ── */
+.config-wrap{background:var(--paper-2);border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3)}
+.config-layout{display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;margin-top:0}
+@media(max-width:900px){.config-layout{grid-template-columns:1fr}}
+.config-col{display:flex;flex-direction:column;gap:14px}
+.cc{background:var(--paper);border:1px solid var(--paper-3);border-radius:var(--r-lg);padding:20px}
+.cc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:12px}
+/* Slider */
+.len-big{display:flex;align-items:baseline;gap:6px;margin-bottom:12px}
+.len-num{font-family:'Instrument Serif',serif;font-size:52px;color:var(--ink);line-height:1;letter-spacing:-0.03em}
+.len-unit{font-size:20px;color:var(--steel);font-weight:300}
+.len-note{font-size:12px;color:var(--steel-2);margin-bottom:12px}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;background:var(--paper-3);border-radius:2px;outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;background:var(--ink);border-radius:50%;cursor:pointer;box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--paper-3);transition:box-shadow .15s}
+input[type=range]::-webkit-slider-thumb:hover{box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--ink)}
+.len-marks{display:flex;justify-content:space-between;font-family:'Geist Mono',monospace;font-size:11px;color:var(--steel-2);margin-top:6px}
+/* Options */
+.opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:440px){.opt-grid{grid-template-columns:1fr}}
+.opt-item{padding:13px;border:1.5px solid var(--paper-3);border-radius:var(--r);cursor:pointer;transition:all .12s;background:var(--paper);user-select:none}
+.opt-item:hover{border-color:var(--steel-2);background:var(--paper-2)}
+.opt-item.active{border-color:var(--ink);background:var(--ink)}
+.opt-radio{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--paper-3);margin-bottom:9px;position:relative;transition:all .12s;flex-shrink:0}
+.opt-item.active .opt-radio{border-color:var(--paper);background:var(--paper)}
+.opt-radio::after{content:'';width:7px;height:7px;border-radius:50%;background:var(--ink);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0;transition:opacity .12s}
+.opt-item.active .opt-radio::after{opacity:1}
+.opt-name{font-size:13px;font-weight:500;color:var(--ink)}
+.opt-item.active .opt-name{color:var(--paper)}
+.opt-sub{font-size:11px;color:var(--steel);margin-top:2px}
+.opt-item.active .opt-sub{color:rgba(247,245,240,.5)}
+.opt-price{font-family:'Geist Mono',monospace;font-size:12px;color:var(--steel);margin-top:7px}
+.opt-item.active .opt-price{color:var(--gold-3)}
+/* Toggle */
+.tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.tog-name{font-size:15px;font-weight:500}
+.tog-sub{font-size:12px;color:var(--steel);margin-top:2px}
+.tog-sw{position:relative;width:46px;height:26px;cursor:pointer;flex-shrink:0}
+.tog-sw input{opacity:0;width:0;height:0;position:absolute}
+.tog-track{position:absolute;inset:0;background:var(--paper-3);border-radius:999px;transition:background .2s}
+.tog-sw input:checked+.tog-track{background:var(--ink)}
+.tog-thumb{position:absolute;top:3px;left:3px;width:20px;height:20px;background:var(--paper);border-radius:50%;transition:transform .2s;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.tog-sw input:checked~.tog-thumb{transform:translateX(20px)}
+.cage-note{margin-top:12px;padding:10px 13px;background:var(--gold-pale);border:1px solid rgba(200,150,12,.2);border-radius:var(--r);font-size:12px;color:var(--warn);line-height:1.5;display:none}
+.cage-note.show{display:block}
+/* Price card */
+.price-sticky{position:sticky;top:76px}
+@media(max-width:900px){.price-sticky{position:static}}
+.price-card{background:var(--ink);border-radius:var(--r-xl);padding:24px;box-shadow:var(--sh-xl);position:relative;overflow:hidden}
+.price-card::before{content:'';position:absolute;top:-50px;right:-50px;width:150px;height:150px;border-radius:50%;background:rgba(200,150,12,.06);pointer-events:none}
+.pc-lbl{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:18px}
+.pc-line{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.pc-line:last-of-type{border-bottom:none}
+.pc-ll{font-size:13px;color:rgba(255,255,255,.45)}
+.pc-lv{font-family:'Geist Mono',monospace;font-size:13px;font-weight:500;color:rgba(255,255,255,.8)}
+.pc-divider{height:1px;background:rgba(255,255,255,.1);margin:14px 0}
+.pc-total{display:flex;justify-content:space-between;align-items:baseline}
+.pc-tl{font-size:13px;color:rgba(255,255,255,.4)}
+.pc-tv{font-family:'Instrument Serif',serif;font-size:34px;color:var(--gold-3);letter-spacing:-0.02em;line-height:1}
+.pc-tcu{font-size:15px;color:rgba(245,208,96,.55);margin-right:3px}
+.order-btn{width:100%;margin-top:20px;padding:14px;background:var(--gold);border:none;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:15px;font-weight:500;color:var(--ink);cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;gap:8px}
+.order-btn:hover{background:var(--gold-2)}
+.pc-note{font-size:11px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;line-height:1.6}
+.stripe-badge{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:10px;font-size:11px;color:rgba(255,255,255,.2)}
+
+/* ── MODAL ── */
+.modal-overlay{
+  display:none;position:fixed;inset:0;
+  background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  z-index:1000;
+  align-items:flex-end;justify-content:center;
+  padding:0;
+}
+.modal-overlay.open{display:flex}
+@media(min-width:600px){
+  .modal-overlay{align-items:center;padding:16px}
+}
+.modal{
+  background:var(--paper);
+  width:100%;max-width:520px;
+  border-radius:20px 20px 0 0;
+  max-height:88vh;
+  display:flex;flex-direction:column;
+  overflow:hidden;
+  box-shadow:0 -4px 32px rgba(0,0,0,.25),0 0 0 1px rgba(0,0,0,.06);
+  animation:slideUp .28s cubic-bezier(.25,.8,.3,1);
+}
+@media(min-width:600px){
+  .modal{border-radius:20px;max-height:92vh;animation:popIn .22s ease}
+}
+@keyframes slideUp{from{transform:translateY(60px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes popIn{from{transform:scale(.96) translateY(6px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+
+/* Modal drag handle on mobile */
+.modal-handle{
+  display:block;width:40px;height:4px;background:var(--paper-3);
+  border-radius:2px;margin:12px auto 0;flex-shrink:0;
+}
+@media(min-width:600px){.modal-handle{display:none}}
+
+/* Modal stepper */
+.modal-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 20px;border-bottom:1px solid var(--paper-3);flex-shrink:0;
+}
+.modal-steps{display:flex;align-items:center;gap:0;flex:1}
+.ms-node{display:flex;align-items:center;gap:8px}
+.ms-dot{
+  width:26px;height:26px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:600;flex-shrink:0;transition:all .2s;
+  background:var(--paper-2);color:var(--steel-2);border:1.5px solid var(--paper-3);
+}
+.ms-dot.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ms-dot.done{background:var(--green-bg);color:var(--green);border-color:rgba(21,128,61,.22);font-size:13px}
+.ms-lbl{font-size:13px;color:var(--steel)}
+.ms-lbl.active{color:var(--ink);font-weight:500}
+.ms-conn{flex:1;height:1px;background:var(--paper-3);margin:0 10px}
+.modal-close{
+  background:var(--paper-2);border:none;cursor:pointer;
+  width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;color:var(--steel);margin-left:12px;
+  transition:all .12s;flex-shrink:0;
+}
+.modal-close:hover{background:var(--paper-3);color:var(--ink)}
+
+/* Modal content scrollable area */
+.modal-body{padding:20px;overflow-y:auto;flex:1;min-height:0}
+.modal-h{font-family:'Instrument Serif',serif;font-size:24px;font-weight:400;letter-spacing:-0.02em;margin-bottom:5px}
+.modal-sub{font-size:13px;color:var(--steel);margin-bottom:18px;line-height:1.6}
+
+/* Order summary in modal */
+.order-box{background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r);padding:14px;margin-bottom:18px}
+.ob-r{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;padding:6px 0;border-bottom:1px solid var(--paper-3)}
+.ob-r:last-of-type{border-bottom:none}
+.ob-l{color:var(--steel);flex-shrink:0;margin-right:12px}
+.ob-v{font-weight:500;color:var(--ink);text-align:right}
+.ob-total{display:flex;justify-content:space-between;padding-top:10px;margin-top:6px;border-top:1.5px solid var(--paper-3)}
+.ob-total .ob-l{font-size:14px;font-weight:600;color:var(--ink)}
+.ob-total .ob-v{font-family:'Geist Mono',monospace;font-size:15px;font-weight:600;color:var(--ink)}
+
+/* Form */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:440px){.form-row{grid-template-columns:1fr}}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:500;color:var(--steel);margin-bottom:5px;letter-spacing:0.02em}
+.field input,.field select{
+  width:100%;padding:11px 13px;
+  border:1.5px solid var(--paper-3);border-radius:var(--r);
+  font-family:'Geist',sans-serif;font-size:15px;color:var(--ink);
+  background:var(--paper);outline:none;transition:border .12s;
+  -webkit-appearance:none;appearance:none;
+}
+.field input:focus,.field select:focus{border-color:var(--ink)}
+.phone-wrap{
+  display:flex;align-items:stretch;
+  border:1.5px solid var(--paper-3);border-radius:var(--r);
+  background:var(--paper);transition:border .12s;overflow:hidden;
+}
+.phone-wrap:focus-within{border-color:var(--ink)}
+.phone-pre{
+  padding:11px 12px 11px 13px;font-size:15px;font-weight:500;
+  color:var(--steel);border-right:1.5px solid var(--paper-3);
+  background:var(--paper-2);white-space:nowrap;
+  display:flex;align-items:center;flex-shrink:0;
+}
+.phone-wrap input{
+  border:none;outline:none;background:transparent;
+  font-family:'Geist',sans-serif;font-size:15px;color:var(--ink);
+  padding:11px 13px;width:100%;-webkit-appearance:none;
+}
+/* Error */
+.field-err{
+  display:none;font-size:12px;color:var(--red);
+  margin-top:5px;padding:8px 11px;
+  background:#fef2f2;border:1px solid rgba(220,38,38,.15);border-radius:7px;
+}
+
+/* Stripe info box */
+.stripe-box{
+  background:var(--paper-2);border:1px solid var(--paper-3);
+  border-radius:var(--r);padding:13px 15px;
+  font-size:13px;color:var(--steel);line-height:1.6;margin-top:4px;
+}
+.stripe-box strong{color:var(--ink);display:block;margin-bottom:4px;font-size:14px}
+
+/* Modal footer */
+.modal-footer{
+  display:flex;gap:10px;padding:14px 20px;
+  border-top:1px solid var(--paper-3);flex-shrink:0;
+  background:var(--paper);
+}
+.btn-back{
+  padding:11px 18px;border:1.5px solid var(--paper-3);
+  border-radius:var(--r);background:var(--paper);
+  font-family:'Geist',sans-serif;font-size:14px;
+  cursor:pointer;color:var(--steel);transition:all .12s;white-space:nowrap;
+}
+.btn-back:hover{border-color:var(--ink);color:var(--ink)}
+.btn-go{
+  flex:1;padding:11px;border:none;border-radius:var(--r);
+  background:var(--ink);font-family:'Geist',sans-serif;
+  font-size:14px;font-weight:500;color:var(--paper);
+  cursor:pointer;transition:all .15s;
+}
+.btn-go:hover{background:var(--ink-2)}
+.btn-go:disabled{background:var(--paper-3);color:var(--steel-2);cursor:not-allowed}
+
+/* ── FOOTER ── */
+.footer-wrap{background:var(--ink-2,#1e1e1c);border-top:1px solid rgba(255,255,255,.05)}
+.footer-main{
+  max-width:1200px;margin:0 auto;
+  padding:clamp(36px,5vw,60px) clamp(16px,4vw,48px);
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;
+}
+@media(max-width:640px){.footer-main{grid-template-columns:1fr;gap:28px}}
+.f-logo{font-family:'Instrument Serif',serif;font-size:20px;color:var(--paper);letter-spacing:-0.02em;margin-bottom:4px}
+.f-logo em{color:var(--gold-2);font-style:normal}
+.f-by{font-size:10px;color:rgba(247,245,240,.28);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px}
+.f-desc{font-size:13px;color:rgba(247,245,240,.35);line-height:1.75;max-width:260px}
+.f-col-h{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:12px}
+.f-link{display:block;font-size:13px;color:rgba(247,245,240,.42);text-decoration:none;margin-bottom:8px;transition:color .12s}
+.f-link:hover{color:var(--paper)}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  padding:12px clamp(16px,4vw,48px);
+  border-top:1px solid rgba(255,255,255,.05);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+}
+.f-copy{font-size:12px;color:rgba(247,245,240,.2)}
+.hidden{display:none!important}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+@media(max-width:700px){.map-grid{grid-template-columns:1fr}}
+
+
+/* ── HOMEPAGE HERO ── */
+.hh{background:var(--ink);min-height:74vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:clamp(64px,10vw,110px) clamp(16px,4vw,48px)}
+.hh::before{content:'';position:absolute;top:-15%;right:-8%;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(200,150,12,.08) 0%,transparent 70%);pointer-events:none}
+.hh-inner{max-width:1200px;margin:0 auto;width:100%;position:relative;z-index:1}
+.hh h1{font-family:'Instrument Serif',serif;font-size:clamp(40px,6.5vw,76px);font-weight:400;line-height:1.04;letter-spacing:-0.03em;color:#fff;margin-bottom:20px;max-width:760px}
+.hh h1 em{font-style:italic;color:rgba(255,255,255,.4)}
+.hh-sub{font-size:clamp(15px,1.7vw,17px);color:rgba(255,255,255,.5);font-weight:300;max-width:520px;line-height:1.75;margin-bottom:44px}
+.hh-products{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px}
+@media(max-width:640px){.hh-products{grid-template-columns:1fr}}
+.pcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-xl);padding:26px 26px 22px;text-decoration:none;display:block;transition:all .2s cubic-bezier(.25,.8,.3,1)}
+.pcard:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2);transform:translateY(-3px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.pcard-icon{font-size:28px;margin-bottom:14px}
+.pcard-name{font-family:'Instrument Serif',serif;font-size:24px;color:#fff;letter-spacing:-0.02em;margin-bottom:6px}
+.pcard-desc{font-size:13px;color:rgba(255,255,255,.45);line-height:1.6;margin-bottom:16px}
+.pcard-cta{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.pcard-cta-txt{font-size:13px;font-weight:500;color:rgba(255,255,255,.6);transition:color .15s}
+.pcard:hover .pcard-cta-txt{color:#fff}
+.pcard-arrow{color:var(--gold);transition:transform .2s}
+.pcard:hover .pcard-arrow{transform:translateX(4px)}
+
+/* ── PRODUCT DESCRIPTIONS ── */
+.prod-desc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+@media(max-width:800px){.prod-desc-grid{grid-template-columns:1fr}}
+.prod-desc-card{background:#fff;border:1px solid var(--paper-3);border-radius:var(--r-xl);padding:28px}
+.prod-desc-icon{font-size:30px;margin-bottom:14px}
+.prod-desc-title{font-family:'Instrument Serif',serif;font-size:24px;color:var(--ink);letter-spacing:-0.02em;margin-bottom:10px}
+.prod-desc-body{font-size:14px;color:var(--steel);line-height:1.75;text-align:justify;margin-bottom:18px}
+.prod-desc-specs{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.prod-desc-spec{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--paper-2);font-size:13px}
+.prod-desc-spec:last-child{border-bottom:none}
+.prod-desc-spec-l{color:var(--steel)}
+.prod-desc-spec-v{font-weight:500;color:var(--ink);font-family:'Geist Mono',monospace;font-size:12px}
+.prod-desc-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;background:var(--ink);color:var(--paper);border-radius:var(--r);font-size:14px;font-weight:500;text-decoration:none;transition:all .15s}
+.prod-desc-cta:hover{background:var(--ink-2);transform:translateY(-1px)}
+
+/* ── STATS BAR ── */
+.stats-bar{background:var(--ink);padding:clamp(28px,4.5vw,48px) clamp(16px,4vw,48px)}
+.stats-bar-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.06);border-radius:var(--r-lg);overflow:hidden}
+@media(max-width:640px){.stats-bar-inner{grid-template-columns:repeat(2,1fr)}}
+.stat{background:rgba(255,255,255,.03);padding:22px 14px;text-align:center}
+.stat-v{font-family:'Instrument Serif',serif;font-size:34px;color:#fff;letter-spacing:-0.03em;line-height:1}
+.stat-l{font-size:11px;color:rgba(255,255,255,.35);margin-top:6px;line-height:1.4}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <span class="brand-main">Catwalks<em> &amp; Ladders</em></span>
+      <span class="brand-sep"></span>
+      <span class="brand-sub">
+        <span class="brand-by">by</span>
+        <span class="brand-name">ABT Steel Contracting</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Menu">&#9776;</button>
+    <div class="nav-desktop">
+      <a href="/" class="nav-link active">Home</a>
+      <a href="/ladders" class="nav-link">Ladders</a>
+      <a href="/catwalks" class="nav-link">Catwalks</a>
+      <a href="/track" class="nav-link">Track order</a>
+      
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="/" class="drawer-link" onclick="closeNav()">Home</a>
+  <a href="/ladders" class="drawer-link" onclick="closeNav()">Ladders</a>
+  <a href="/catwalks" class="drawer-link" onclick="closeNav()">Catwalks</a>
+  <a href="/track" class="drawer-link" onclick="closeNav()">Track order</a>
+  
+</div>
+
+<!-- HERO -->
+<div class="hh">
+  <div class="hh-inner">
+    <div class="hero-tag" style="display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,12,.12);border:1px solid rgba(200,150,12,.25);padding:6px 14px;border-radius:999px;margin-bottom:26px">
+      <span class="tag-dot" style="width:6px;height:6px;border-radius:50%;background:var(--gold-2);animation:blink 2s infinite"></span>
+      <span style="font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold-2)">Dubai, UAE — Industrial Steel Fabrication</span>
+    </div>
+    <h1>Built to spec.<br><em>Built to last.</em></h1>
+    <p class="hh-sub">ABT Steel Contracting LLC manufactures industrial access systems to your exact dimensions — ladders and catwalks, engineered, fabricated, and installed by our team across the UAE.</p>
+    <div class="hh-products">
+      <a href="/ladders" class="pcard">
+        <div class="pcard-icon">&#129691;</div>
+        <div class="pcard-name">Industrial Ladders</div>
+        <div class="pcard-desc">Custom-fabricated access ladders in galvanized steel, stainless steel, or aluminium. Choose length, cage, coating, and delivery.</div>
+        <div class="pcard-cta"><span class="pcard-cta-txt">Configure and Price Ladders</span><span class="pcard-arrow">&#8594;</span></div>
+      </a>
+      <a href="/catwalks" class="pcard">
+        <div class="pcard-icon">&#127959;</div>
+        <div class="pcard-name">Catwalk Systems</div>
+        <div class="pcard-desc">900mm wide industrial catwalk platforms with GFRP or GI grating, lifeline, and handrail safety systems.</div>
+        <div class="pcard-cta"><span class="pcard-cta-txt">Configure and Price Catwalks</span><span class="pcard-arrow">&#8594;</span></div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT DESCRIPTIONS -->
+<div class="about-wrap" id="about">
+  <div class="section">
+    <div class="eyebrow gold">Our products</div>
+    <h2 style="color:var(--ink)">Two systems, <em style="font-style:italic;color:var(--steel)">one standard</em></h2>
+    <p style="font-size:15px;color:var(--steel);line-height:1.8;margin-top:16px;max-width:720px;text-align:justify">Every product we make is fabricated to order — no stock sizes, no compromises. Whether you need a single access ladder or a full catwalk platform, our Dubai workshop builds it to your exact site requirements.</p>
+
+    <div class="prod-desc-grid">
+      <div class="prod-desc-card">
+        <div class="prod-desc-icon">&#129691;</div>
+        <div class="prod-desc-title">Industrial Ladders</div>
+        <div class="prod-desc-body">Access ladders fabricated in galvanized mild steel, stainless steel SS316, or aluminium — built to any length between 1m and 20m. Add a safety cage, choose your coating (raw, powdercoated in any RAL colour, or epoxy), and select delivery and installation. Every ladder is built to carry up to 200kg depending on material.</div>
+        <div class="prod-desc-specs">
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Materials</span><span class="prod-desc-spec-v">Galv MS &middot; SS316 &middot; Al LD &middot; Al HD</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Length range</span><span class="prod-desc-spec-v">1m &ndash; 20m</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Load capacity</span><span class="prod-desc-spec-v">Up to 200 kg</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Starting price</span><span class="prod-desc-spec-v">AED 413 /m</span></div>
+        </div>
+        <a href="/ladders" class="prod-desc-cta">Configure and Price Ladders &#8594;</a>
+      </div>
+
+      <div class="prod-desc-card">
+        <div class="prod-desc-icon">&#127959;</div>
+        <div class="prod-desc-title">Catwalk Systems</div>
+        <div class="prod-desc-body">900mm wide catwalk platforms fabricated to your layout, starting from 3m in length. Choose GFRP grating for corrosion resistance in chemical or coastal environments, or GI grating for heavy-duty industrial use. Add a safety lifeline, handrail on one or both sides, and a verified load calculation report for permit submissions.</div>
+        <div class="prod-desc-specs">
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Grating types</span><span class="prod-desc-spec-v">GFRP 50&times;50 &middot; GI 100&times;40</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Width</span><span class="prod-desc-spec-v">900mm standard</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Max drop from soffit</span><span class="prod-desc-spec-v">2.5m</span></div>
+          <div class="prod-desc-spec"><span class="prod-desc-spec-l">Starting price</span><span class="prod-desc-spec-v">AED 1,450 /m&sup2;</span></div>
+        </div>
+        <a href="/catwalks" class="prod-desc-cta">Configure and Price Catwalks &#8594;</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stat"><div class="stat-v">2</div><div class="stat-l">Product lines<br>Ladders &amp; Catwalks</div></div>
+    <div class="stat"><div class="stat-v">7</div><div class="stat-l">Emirates served<br>across the UAE</div></div>
+    <div class="stat"><div class="stat-v">10+</div><div class="stat-l">Years of steel<br>fabrication</div></div>
+    <div class="stat"><div class="stat-v">100%</div><div class="stat-l">Custom made<br>to your spec</div></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="section" id="how-it-works">
+  <div class="eyebrow muted">Process</div>
+  <h2>How it works</h2>
+  <div class="hiw-grid">
+    <div class="hiw-item"><div class="hiw-n">01</div><div class="hiw-icon">&#9881;&#65039;</div><div class="hiw-title">Configure</div><div class="hiw-body">Choose your product — ladder or catwalk. Set dimensions, material, and finish. Get an instant price.</div></div>
+    <div class="hiw-item"><div class="hiw-n">02</div><div class="hiw-icon">&#128179;</div><div class="hiw-title">Pay Online</div><div class="hiw-body">Secure checkout by card, Apple Pay, Google Pay, or UAE bank transfer.</div></div>
+    <div class="hiw-item"><div class="hiw-n">03</div><div class="hiw-icon">&#128295;</div><div class="hiw-title">We Fabricate</div><div class="hiw-body">Production begins in our Dubai workshop once payment is confirmed.</div></div>
+    <div class="hiw-item"><div class="hiw-n">04</div><div class="hiw-icon">&#128666;</div><div class="hiw-title">Deliver &amp; Install</div><div class="hiw-body">We schedule delivery and installation at your site anywhere in the UAE.</div></div>
+  </div>
+</div>
+
+<!-- MAP -->
+<div style="background:var(--paper-2);border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3)">
+  <div class="section" style="padding-bottom:0">
+    <div class="eyebrow muted">Find us</div>
+    <h2 style="margin-bottom:24px">Our location</h2>
+    <div class="map-grid" style="padding-bottom:clamp(48px,7vw,88px)">
+      <div>
+        <p style="font-size:15px;color:var(--steel);line-height:1.8;text-align:justify;margin-bottom:20px">Our fabrication workshop and offices are based in Dubai, UAE. We serve clients across all Emirates — from Abu Dhabi to Fujairah — with delivery and installation coordinated directly with your site team.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">📍</span>
+            <div>
+              <div style="font-size:14px;font-weight:500;color:var(--ink);margin-bottom:2px">ABT Steel Contracting LLC</div>
+              <div style="font-size:13px;color:var(--steel)">Dubai, United Arab Emirates</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">📞</span>
+            <div>
+              <a href="tel:+97143415464" style="font-size:13px;color:var(--ink);text-decoration:none;display:block">+971 4 341 5464</a>
+              <a href="tel:+971529972969" style="font-size:13px;color:var(--ink);text-decoration:none;display:block;margin-top:2px">+971 52 997 2969</a>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <span style="font-size:18px;margin-top:1px">✉️</span>
+            <a href="mailto:contact@albesharaengineering.com" style="font-size:13px;color:var(--ink);text-decoration:none">contact@albesharaengineering.com</a>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA" target="_blank" rel="noopener"
+          style="display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:11px 20px;background:var(--ink);color:var(--paper);border-radius:var(--r);font-size:14px;font-weight:500;text-decoration:none;transition:background .15s"
+          onmouseover="this.style.background='#1e1e1c'" onmouseout="this.style.background='var(--ink)'">
+          📍 Open in Google Maps
+        </a>
+      </div>
+      <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--paper-3);box-shadow:var(--sh)">
+        <div style="position:relative;height:320px;background:#e8e4dc;overflow:hidden;cursor:pointer" onclick="window.open('https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA','_blank')" title="Click to open in Google Maps">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=55.185728,25.079035,55.285728,25.159035&layer=mapnik&marker=25.119035,55.235728"
+            width="100%" height="360" style="border:0;display:block;margin-top:-20px" loading="lazy">
+          </iframe>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none">
+            <div style="background:white;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:500;color:#0c0c0b;box-shadow:0 2px 12px rgba(0,0,0,.2);display:flex;align-items:center;gap:6px">
+              📍 Click to open in Google Maps
+            </div>
+          </div>
+        </div>
+        <div style="padding:14px 16px;background:var(--paper);border-top:1px solid var(--paper-3);display:flex;align-items:center;justify-content:space-between">
+          <span style="font-size:13px;color:var(--steel)">Dubai, United Arab Emirates</span>
+          <a href="https://maps.app.goo.gl/sRgDiEa6ByFPPjDcA" target="_blank" rel="noopener" style="font-size:12px;font-weight:500;color:var(--ink);text-decoration:none">View on Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<div class="footer-wrap">
+  <div class="footer-main">
+    <div>
+      <div class="f-logo">Catwalks<em> &amp; Ladders</em></div>
+      <div class="f-by">by ABT Steel Contracting LLC</div>
+      <div class="f-desc">Custom industrial ladders and catwalk systems manufactured to your exact specification. Serving the UAE construction sector.</div>
+    </div>
+    <div>
+      <div class="f-col-h">Products</div>
+      <a href="/ladders" class="f-link">Industrial Ladders</a>
+      <a href="/catwalks" class="f-link">Catwalk Systems</a>
+    </div>
+    <div>
+      <div class="f-col-h">Navigate</div>
+      <a href="/" class="f-link">Home</a>
+      <a href="/track" class="f-link">Track your order</a>
+      <a href="mailto:contact@albesharaengineering.com" class="f-link">Contact us</a>
+    </div>
+    <div>
+      <div class="f-col-h">Contact</div>
+      <a href="mailto:contact@albesharaengineering.com" class="f-link">contact@albesharaengineering.com</a>
+      <a href="tel:+97143415464" class="f-link">+971 4 341 5464</a>
+      <a href="tel:+971529972969" class="f-link">+971 52 997 2969</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="f-copy">&copy; 2026 ABT Steel Contracting LLC. All rights reserved.</span>
+    <span class="f-copy">Dubai, UAE &middot; catwalk-ladders.com</span>
+  </div>
+</div>
+
+<script>
+function toggleNav(){var d=document.getElementById('nav-drawer'),b=document.getElementById('burger'),o=d.classList.toggle('open');b.textContent=o?'\u2715':'\u2630';document.body.style.overflow=o?'hidden':'';}
+function closeNav(){var d=document.getElementById('nav-drawer');if(d)d.classList.remove('open');var b=document.getElementById('burger');if(b)b.textContent='\u2630';document.body.style.overflow='';}
+(function(){
+  document.body.style.cssText='opacity:0;transition:opacity .25s ease';
+  window.addEventListener('load',function(){document.body.style.opacity='1';});
+  document.querySelectorAll('a[href]').forEach(function(a){
+    var href=a.getAttribute('href');
+    if(!href||href.startsWith('#')||href.startsWith('mailto')||href.startsWith('tel')||href.startsWith('http')||a.target==='_blank')return;
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      document.body.style.opacity='0';
+      setTimeout(function(){window.location.href=href;},200);
+    });
+  });
+})();
+</script>
+</body>
+</html>

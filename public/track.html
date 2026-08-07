@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Your Order — Catwalks &amp; Ladders by ABT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0C0C0B;--ink-2:#1E1E1C;
+  --paper:#F7F5F0;--paper-2:#EFECE5;--paper-3:#E0DDD6;
+  --gold:#C8960C;--gold-2:#E8B020;--gold-3:#F5D060;--gold-pale:#FAF0D0;
+  --steel:#6B7280;--steel-2:#9CA3AF;
+  --green:#15803D;--green-bg:#F0FDF4;
+  --red:#DC2626;--warn:#92400E;--warn-bg:#FFFBEB;
+  --r:10px;--r-lg:16px;--r-xl:22px;
+  --sh:0 2px 8px rgba(12,12,11,.06);
+  --sh-lg:0 8px 32px rgba(12,12,11,.1);
+  --sh-xl:0 24px 64px rgba(12,12,11,.2);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Geist',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+
+/* NAV — identical to main site */
+nav{position:sticky;top:0;z-index:900;background:rgba(247,245,240,.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--paper-3)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 clamp(16px,4vw,48px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-main{font-family:'Instrument Serif',serif;font-size:20px;color:var(--ink);letter-spacing:-0.02em}
+.brand-main em{color:var(--gold);font-style:normal}
+.brand-sep{width:1px;height:28px;background:var(--paper-3)}
+.brand-sub{display:flex;flex-direction:column}
+.brand-by{font-size:9px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);line-height:1;margin-bottom:2px}
+.brand-name{font-size:11px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink);line-height:1}
+.nav-back{font-size:13px;color:var(--steel);text-decoration:none;padding:7px 14px;border:1.5px solid var(--paper-3);border-radius:8px;transition:all .15s}
+.nav-back:hover{color:var(--ink);border-color:var(--ink)}
+
+/* PAGE LAYOUT */
+.page{max-width:680px;margin:0 auto;padding:clamp(40px,7vw,80px) clamp(16px,4vw,32px)}
+
+/* HERO SECTION */
+.hero{text-align:center;margin-bottom:40px;animation:fadeUp .4s ease}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:14px}
+h1{font-family:'Instrument Serif',serif;font-size:clamp(32px,5vw,48px);font-weight:400;letter-spacing:-0.03em;color:var(--ink);margin-bottom:10px}
+h1 em{font-style:italic;color:var(--steel)}
+.hero-sub{font-size:15px;color:var(--steel);max-width:420px;margin:0 auto 32px;line-height:1.7}
+
+/* SEARCH */
+.search-card{background:#fff;border:1px solid var(--paper-3);border-radius:var(--r-xl);padding:24px;box-shadow:var(--sh-lg);margin-bottom:8px}
+.search-box{display:flex;gap:8px}
+.search-input{flex:1;padding:13px 16px;border:1.5px solid var(--paper-3);border-radius:var(--r);font-family:'Geist Mono',monospace;font-size:15px;color:var(--ink);background:var(--paper);outline:none;transition:border .15s;letter-spacing:0.05em;text-transform:uppercase}
+.search-input::placeholder{font-family:'Geist',sans-serif;text-transform:none;letter-spacing:normal;font-size:14px;color:var(--steel-2)}
+.search-input:focus{border-color:var(--ink)}
+.search-btn{padding:13px 22px;background:var(--ink);color:var(--paper);border:none;border-radius:var(--r);font-family:'Geist',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:all .15s;white-space:nowrap}
+.search-btn:hover{background:var(--ink-2)}
+.search-hint{font-size:12px;color:var(--steel-2);text-align:center;margin-top:10px}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.anim-up{animation:fadeUp .35s ease}
+.anim-in{animation:fadeIn .3s ease}
+
+/* STATES */
+.state-loading{display:none;text-align:center;padding:48px 0}
+.spinner{width:28px;height:28px;border:2.5px solid var(--paper-3);border-top-color:var(--ink);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 14px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.state-error{display:none;background:#fef2f2;border:1px solid rgba(220,38,38,.2);border-radius:var(--r-lg);padding:20px 24px;text-align:center;margin-bottom:24px}
+.state-error h3{font-size:16px;color:var(--red);margin-bottom:6px}
+.state-error p{font-size:13px;color:#7f1d1d;line-height:1.6}
+.state-result{display:none}
+
+/* RESULT */
+.result-header{background:var(--ink);border-radius:var(--r-xl);padding:24px 28px;margin-bottom:14px;position:relative;overflow:hidden}
+.result-header::before{content:'';position:absolute;top:-40px;right:-40px;width:120px;height:120px;border-radius:50%;background:rgba(200,150,12,.07);pointer-events:none}
+.rh-ref{font-family:'Geist Mono',monospace;font-size:12px;color:rgba(255,255,255,.35);letter-spacing:0.08em;margin-bottom:8px}
+.rh-name{font-size:18px;font-weight:500;color:#fff;margin-bottom:3px}
+.rh-email{font-size:13px;color:rgba(255,255,255,.4)}
+.rh-total{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);display:flex;align-items:baseline;gap:8px}
+.rh-total-l{font-size:12px;color:rgba(255,255,255,.3)}
+.rh-total-v{font-family:'Instrument Serif',serif;font-size:30px;color:var(--gold-3);letter-spacing:-0.02em;line-height:1}
+.rh-total-cu{font-size:15px;color:rgba(245,208,96,.55);margin-right:3px}
+.status-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:500;margin-top:14px}
+
+/* CARDS */
+.card{background:#fff;border:1px solid var(--paper-3);border-radius:var(--r-lg);padding:22px 24px;margin-bottom:14px}
+.card-title{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--steel-2);margin-bottom:16px}
+.info-row{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--paper-2);font-size:14px;gap:12px}
+.info-row:last-child{border-bottom:none}
+.ir-l{color:var(--steel);flex-shrink:0}
+.ir-v{font-weight:500;text-align:right}
+
+/* TIMELINE */
+.tl-steps{display:flex;flex-direction:column;gap:0}
+.tl-step{display:flex;gap:14px;position:relative;padding-bottom:20px}
+.tl-step:last-child{padding-bottom:0}
+.tl-step-left{display:flex;flex-direction:column;align-items:center;width:28px;flex-shrink:0}
+.tl-dot{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;z-index:1;border:2px solid var(--paper-3);background:var(--paper-2);color:var(--steel-2);transition:all .3s}
+.tl-dot.done{background:var(--green-bg);border-color:var(--green);color:var(--green)}
+.tl-dot.active{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 0 0 4px rgba(12,12,11,.08)}
+.tl-dot.cancelled{background:#fef2f2;border-color:var(--red);color:var(--red)}
+.tl-line{flex:1;width:2px;background:var(--paper-3);margin-top:2px;transition:background .3s}
+.tl-line.done{background:var(--green)}
+.tl-step:last-child .tl-line{display:none}
+.tl-content{padding-top:3px;flex:1}
+.tl-label{font-size:14px;font-weight:500;color:var(--steel-2);transition:color .3s}
+.tl-label.done{color:var(--green)}
+.tl-label.active{color:var(--ink)}
+.tl-label.cancelled{color:var(--red)}
+.tl-sub{font-size:12px;color:var(--steel);margin-top:3px;line-height:1.5}
+
+/* ADMIN NOTE */
+.note-card{background:var(--gold-pale);border:1px solid rgba(200,150,12,.2);border-radius:var(--r-lg);padding:18px 22px;margin-bottom:14px}
+.note-label{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.note-text{font-size:14px;color:#78350F;line-height:1.7}
+
+/* CONTACT */
+.contact-card{background:var(--paper-2);border:1px solid var(--paper-3);border-radius:var(--r-lg);padding:18px 22px;font-size:13px;color:var(--steel);line-height:1.7;text-align:center}
+.contact-card a{color:var(--ink);text-decoration:none;font-weight:500}
+
+.page-footer{text-align:center;padding:32px 16px;font-size:12px;color:var(--steel-2)}
+
+.burger{display:none;background:none;border:1px solid var(--paper-3);border-radius:8px;cursor:pointer;padding:7px 10px;font-size:18px;color:var(--ink);line-height:1}
+.nav-drawer{display:none;position:fixed;top:60px;left:0;right:0;bottom:0;background:var(--paper);z-index:800;flex-direction:column;padding:20px clamp(16px,4vw,48px);gap:6px;border-top:1px solid var(--paper-3);overflow-y:auto}
+.nav-drawer.open{display:flex}
+.drawer-link{display:block;font-size:16px;color:var(--ink);text-decoration:none;padding:14px 16px;border-radius:var(--r);transition:background .12s}
+.drawer-link:hover{background:var(--paper-2)}
+.drawer-cta{display:block;text-align:center;background:var(--ink);color:var(--paper);padding:14px 16px;border-radius:var(--r);font-size:16px;font-weight:500;text-decoration:none;margin-top:8px}
+@media(max-width:700px){.nav-desktop{display:none}.burger{display:block}}
+
+/* ── FOOTER ── */
+.footer-wrap{background:var(--ink-2,#1e1e1c);border-top:1px solid rgba(255,255,255,.05)}
+.footer-main{
+  max-width:1200px;margin:0 auto;
+  padding:clamp(36px,5vw,60px) clamp(16px,4vw,48px);
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;
+}
+@media(max-width:640px){.footer-main{grid-template-columns:1fr;gap:28px}}
+.f-logo{font-family:'Instrument Serif',serif;font-size:20px;color:var(--paper);letter-spacing:-0.02em;margin-bottom:4px}
+.f-logo em{color:var(--gold-2);font-style:normal}
+.f-by{font-size:10px;color:rgba(247,245,240,.28);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px}
+.f-desc{font-size:13px;color:rgba(247,245,240,.35);line-height:1.75;max-width:260px}
+.f-col-h{font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.2);margin-bottom:12px}
+.f-link{display:block;font-size:13px;color:rgba(247,245,240,.42);text-decoration:none;margin-bottom:8px;transition:color .12s}
+.f-link:hover{color:var(--paper)}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  padding:12px clamp(16px,4vw,48px);
+  border-top:1px solid rgba(255,255,255,.05);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+}
+.f-copy{font-size:12px;color:rgba(247,245,240,.2)}
+.hidden{display:none!important}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+@media(max-width:700px){.map-grid{grid-template-columns:1fr}}
+
+.nav-link{font-size:14px;color:var(--steel);text-decoration:none;padding:7px 12px;border-radius:8px;transition:all .15s;white-space:nowrap}
+.nav-link:hover{color:var(--ink);background:var(--paper-2)}
+.nav-cta{background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:8px;font-size:14px;font-weight:500;text-decoration:none;transition:all .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--ink-2)}
+.burger{display:none;background:none;border:1px solid var(--paper-3);border-radius:8px;cursor:pointer;padding:7px 10px;font-size:18px;color:var(--ink);line-height:1;transition:all .15s}
+.burger:hover{background:var(--paper-2)}
+
+/* Mobile nav drawer */
+.nav-drawer{
+  display:none;
+  position:fixed;top:60px;left:0;right:0;bottom:0;
+  background:var(--paper);
+  z-index:800;
+  flex-direction:column;
+  padding:20px clamp(16px,4vw,48px);
+  gap:6px;
+  border-top:1px solid var(--paper-3);
+  overflow-y:auto;
+}
+.nav-drawer.open{display:flex}
+.drawer-link{
+  display:block;font-size:16px;font-weight:400;color:var(--ink);
+  text-decoration:none;padding:14px 16px;border-radius:var(--r);
+  transition:background .12s;
+}
+.drawer-link:hover{background:var(--paper-2)}
+.drawer-cta{
+  display:block;text-align:center;
+  background:var(--ink);color:var(--paper);
+  padding:14px 16px;border-radius:var(--r);
+  font-size:16px;font-weight:500;text-decoration:none;margin-top:8px;
+}
+@media(max-width:760px){.footer-main{grid-template-columns:1fr 1fr;gap:28px}}
+@media(max-width:480px){.footer-main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <span class="brand-main">Catwalks<em> &amp; Ladders</em></span>
+      <span class="brand-sep"></span>
+      <span class="brand-sub">
+        <span class="brand-by">by</span>
+        <span class="brand-name">ABT Steel Contracting</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Menu">&#9776;</button>
+    <div class="nav-desktop">
+      <a href="/" class="nav-link">Home</a>
+      <a href="/ladders#configurator" class="nav-link">Ladders</a>
+      <a href="/catwalks" class="nav-link">Catwalks</a>
+      <a href="/track" class="nav-link active">Track order</a>
+      <a href="/ladders#configurator" class="nav-cta">Get a price →</a>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="/" class="drawer-link" onclick="closeNav()">Home</a>
+  <a href="/ladders#configurator" class="drawer-link" onclick="closeNav()">Ladders</a>
+  <a href="/catwalks" class="drawer-link" onclick="closeNav()">Catwalks</a>
+  <a href="/track" class="drawer-link" onclick="closeNav()">Track order</a>
+  <a href="/ladders#configurator" class="drawer-cta" onclick="closeNav()">Get a price →</a>
+</div>
+
+<div class="page">
+
+  <div class="hero">
+    <div class="eyebrow">Order tracking</div>
+    <h1>Track your <em>order</em></h1>
+    <p class="hero-sub">Enter your order reference number to see real-time status updates on your ladder.</p>
+  </div>
+
+  <div class="search-card">
+    <div class="search-box" style="margin-bottom:10px">
+      <input class="search-input" id="ref-input" type="text" placeholder="e.g. CLR-MQG2TCWD-DOV" maxlength="30"
+        oninput="this.value=this.value.toUpperCase()"
+        onkeydown="if(event.key==='Enter')trackOrder()">
+    </div>
+    <div class="search-box">
+      <input class="search-input" id="email-input" type="email" placeholder="Email address used when ordering"
+        style="font-family:'Geist',sans-serif;text-transform:none;letter-spacing:normal;font-size:14px"
+        onkeydown="if(event.key==='Enter')trackOrder()">
+      <button class="search-btn" onclick="trackOrder()">Track →</button>
+    </div>
+    <p class="search-hint">Enter your order reference and the email address you used when ordering</p>
+  </div>
+
+  <div class="state-loading" id="state-loading">
+    <div class="spinner"></div>
+    <div style="font-size:14px;color:var(--steel)">Looking up your order…</div>
+  </div>
+
+  <div class="state-error" id="state-error">
+    <h3 id="err-title">Order not found</h3>
+    <p id="err-body">We couldn't find an order with that reference. Please check your confirmation email and try again.</p>
+  </div>
+
+  <div class="state-result anim-up" id="state-result">
+
+    <div class="result-header">
+      <div class="rh-ref" id="rh-ref"></div>
+      <div class="rh-name" id="rh-name"></div>
+      <div class="rh-email" id="rh-email"></div>
+      <div id="rh-badge"></div>
+      <div class="rh-total">
+        <span class="rh-total-l">Order total</span>
+        <span class="rh-total-v"><span class="rh-total-cu">AED</span><span id="rh-total"></span></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Order progress</div>
+      <div id="special-banner"></div>
+      <div class="tl-steps" id="tl-steps"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Your configuration</div>
+      <div id="config-rows"></div>
+    </div>
+
+    <div class="note-card" id="note-card" style="display:none">
+      <div class="note-label">Message from ABT</div>
+      <div class="note-text" id="note-text"></div>
+    </div>
+
+    <div class="contact-card">
+      Questions about your order? Contact us at
+      <a href="mailto:contact@albesharaengineering.com">contact@albesharaengineering.com</a>
+      or call <a href="tel:+97143415464">+971 4 341 5464</a>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<div class="footer-wrap">
+  <div class="footer-main">
+    <div>
+      <div class="f-logo">Catwalks<em> &amp; Ladders</em></div>
+      <div class="f-by">by ABT Steel Contracting LLC</div>
+      <div class="f-desc">Custom industrial access ladders manufactured to specification. Galvanized, stainless steel, and aluminium.</div>
+    </div>
+    <div>
+      <div class="f-col-h">Products</div>
+      <a href="/ladders#configurator" class="f-link">Industrial Ladders</a>
+      <a href="/catwalks" class="f-link">Catwalk Systems</a>
+    </div>
+    <div>
+      <div class="f-col-h">Navigate</div>
+      <a href="/" class="f-link">Home</a>
+      <a href="/track" class="f-link">Track your order</a>
+      <a href="mailto:contact@albesharaengineering.com" class="f-link">Contact us</a>
+    </div>
+    <div>
+      <div class="f-col-h">Contact</div>
+      <a href="mailto:contact@albesharaengineering.com" class="f-link">contact@albesharaengineering.com</a>
+      <a href="tel:+97143415464" class="f-link">+971 4 341 5464</a>
+      <a href="tel:+971529972969" class="f-link">+971 52 997 2969</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="f-copy">&copy; 2026 ABT Steel Contracting LLC. All rights reserved.</span>
+    <span class="f-copy">Dubai, UAE &middot; catwalk-ladders.com</span>
+  </div>
+</div>
+
+
+<script>
+const TIMELINE = [
+  { key:'payment_verified',    label:'Order Placed',            sub:'Payment confirmed. Your order has been received by our team.' },
+  { key:'in_design',           label:'In Design',               sub:'Our team is reviewing your specifications and preparing the design.' },
+  { key:'in_fabrication',      label:'In Fabrication',          sub:'Your ladder is being fabricated in our Dubai workshop.' },
+  { key:'ready',               label:'Ready',                   sub:'Your ladder has been fabricated and quality-checked.' },
+  { key:'awaiting_delivery',   label:'Awaiting Delivery',       sub:'Scheduled for delivery. Our team will contact you to arrange.' },
+  { key:'out_for_delivery',    label:'Out for Delivery',        sub:'Your ladder is on its way to your site.' },
+  { key:'completed_delivered', label:'Delivered & Completed',   sub:'Your ladder has been delivered and installed at your site.' },
+];
+
+const SPECIAL = {
+  awaiting_bank_transfer: { label:'Awaiting Bank Transfer', sub:'Your order is pending. Once we confirm receipt of your bank transfer, fabrication will begin.', color:'#D97706' },
+  awaiting_customer:      { label:'Awaiting Your Input',    sub:'Our team needs information from you. Please check your email or contact us.',                   color:'#EF4444' },
+  completed_pickup:       { label:'Picked Up — Complete',   sub:'Your ladder has been collected from our warehouse. Order complete.',                             color:'#10B981' },
+  cancelled:              { label:'Cancelled',              sub:'This order has been cancelled. Please contact us if you have questions.',                        color:'#DC2626' },
+};
+
+const STATUS_COLORS = {
+  awaiting_payment:'#F59E0B',awaiting_bank_transfer:'#D97706',payment_verified:'#3B82F6',
+  in_design:'#8B5CF6',in_fabrication:'#7C3AED',ready:'#059669',awaiting_delivery:'#F97316',
+  awaiting_customer:'#EF4444',out_for_delivery:'#0EA5E9',completed_delivered:'#10B981',
+  completed_pickup:'#10B981',cancelled:'#DC2626',
+};
+const STATUS_LABELS = {
+  awaiting_payment:'Awaiting Payment',awaiting_bank_transfer:'Awaiting Bank Transfer',
+  payment_verified:'Order Placed',in_design:'In Design',in_fabrication:'In Fabrication',
+  ready:'Ready',awaiting_delivery:'Awaiting Delivery',awaiting_customer:'Awaiting Your Input',
+  out_for_delivery:'Out for Delivery',completed_delivered:'Delivered & Completed',
+  completed_pickup:'Picked Up',cancelled:'Cancelled',
+};
+
+function setState(id) {
+  ['state-loading','state-error','state-result'].forEach(s => {
+    const el = document.getElementById(s);
+    el.style.display = s === id ? 'block' : 'none';
+    if (s === id && s === 'state-result') el.style.animation = 'fadeUp .35s ease';
+  });
+}
+
+async function trackOrder() {
+  const ref = document.getElementById('ref-input').value.trim().toUpperCase();
+  if (!ref) { document.getElementById('ref-input').focus(); return; }
+  setState('state-loading');
+  try {
+    const email = document.getElementById('email-input').value.trim();
+    const params = new URLSearchParams({ ref });
+    if (email) params.append('email', email);
+    const res  = await fetch('/api/track?' + params.toString());
+    const data = await res.json();
+    if (!res.ok || data.error) {
+      let errTitle = res.status === 404 ? 'Order not found' : res.status === 403 ? 'Email required' : 'Something went wrong';
+      document.getElementById('err-title').textContent = errTitle;
+      document.getElementById('err-body').textContent  = data.error || 'Please try again.';
+      document.getElementById('state-error').style.display = 'block';
+      document.getElementById('state-loading').style.display = 'none';
+      if (data.require_email) {
+        document.getElementById('email-input').focus();
+        document.getElementById('email-input').style.borderColor = 'var(--red)';
+      }
+      return;
+    }
+    renderResult(data);
+    setState('state-result');
+  } catch(e) {
+    document.getElementById('err-title').textContent = 'Connection error';
+    document.getElementById('err-body').textContent  = 'Unable to reach the server. Please try again.';
+    document.getElementById('state-error').style.display = 'block';
+    document.getElementById('state-loading').style.display = 'none';
+  }
+}
+
+function ir(l, v) {
+  const d = document.createElement('div'); d.className = 'info-row';
+  const sl = document.createElement('span'); sl.className = 'ir-l'; sl.textContent = l;
+  const sv = document.createElement('span'); sv.className = 'ir-v'; sv.textContent = v;
+  d.appendChild(sl); d.appendChild(sv);
+  return d;
+}
+
+function renderResult(o) {
+  document.getElementById('rh-ref').textContent   = o.ref;
+  document.getElementById('rh-name').textContent  = o.first_name + ' ' + o.last_name;
+  // H2: email/phone/address not returned in tracking response (PII protected)
+  document.getElementById('rh-email').textContent = '';
+  document.getElementById('rh-total').textContent = parseFloat(o.total_aed).toLocaleString('en-AE', { minimumFractionDigits: 2 });
+
+  const color = STATUS_COLORS[o.status] || '#9ca3af';
+  const label = STATUS_LABELS[o.status] || o.status;
+  const badge = document.getElementById('rh-badge');
+  badge.innerHTML = '';
+  const b = document.createElement('div');
+  b.className = 'status-badge';
+  b.style.cssText = `background:${color}20;border:1px solid ${color}44;color:${color}`;
+  b.textContent = label;
+  badge.appendChild(b);
+
+  // Special banner
+  const special = SPECIAL[o.status];
+  const banner  = document.getElementById('special-banner');
+  if (special && o.status !== 'completed_delivered') {
+    banner.innerHTML = '';
+    const bDiv = document.createElement('div');
+    bDiv.style.cssText = `margin-bottom:18px;padding:12px 16px;background:${special.color}14;border:1px solid ${special.color}33;border-radius:10px`;
+    bDiv.innerHTML = `<div style="font-size:13px;font-weight:500;color:${special.color};margin-bottom:3px">${special.label}</div><div style="font-size:12px;color:#374151;line-height:1.5">${special.sub}</div>`;
+    banner.appendChild(bDiv);
+  } else {
+    banner.innerHTML = '';
+  }
+
+  // Timeline
+  const tlEl    = document.getElementById('tl-steps');
+  tlEl.innerHTML = '';
+  const curIdx  = TIMELINE.findIndex(s => s.key === o.status);
+  const isSpec  = !!SPECIAL[o.status] && !['completed_delivered','completed_pickup'].includes(o.status);
+  const isCancelled = o.status === 'cancelled';
+
+  TIMELINE.forEach((step, i) => {
+    const isDone   = !isCancelled && !isSpec && curIdx > i;
+    const isActive = !isCancelled && !isSpec && i === curIdx;
+    const dotClass = isCancelled && i === curIdx ? 'tl-dot cancelled' : isDone ? 'tl-dot done' : isActive ? 'tl-dot active' : 'tl-dot';
+    const lineClass = isDone ? 'tl-line done' : 'tl-line';
+    const lblClass  = isCancelled && i === curIdx ? 'tl-label cancelled' : isDone ? 'tl-label done' : isActive ? 'tl-label active' : 'tl-label';
+
+    const el = document.createElement('div');
+    el.className = 'tl-step';
+    el.innerHTML = `
+      <div class="tl-step-left">
+        <div class="${dotClass}">${isDone ? '✓' : i + 1}</div>
+        <div class="${lineClass}"></div>
+      </div>
+      <div class="tl-content">
+        <div class="${lblClass}">${step.label}</div>
+        ${isActive ? `<div class="tl-sub">${step.sub}</div>` : ''}
+      </div>`;
+    tlEl.appendChild(el);
+  });
+
+  if (isCancelled) {
+    const el = document.createElement('div');
+    el.className = 'tl-step';
+    el.innerHTML = `<div class="tl-step-left"><div class="tl-dot cancelled">✕</div></div><div class="tl-content"><div class="tl-label cancelled">Cancelled</div><div class="tl-sub" style="color:var(--red);opacity:.7">This order has been cancelled. Please contact us if you have questions.</div></div>`;
+    tlEl.appendChild(el);
+  }
+
+  // Config rows
+  const cfgEl = document.getElementById('config-rows');
+  cfgEl.innerHTML = '';
+  const delivLabel = o.delivery
+    ? (o.delivery_type === 'dubai_sharjah' ? 'Dubai/Sharjah delivery' : o.delivery_type === 'other_emirate' ? 'Other emirate delivery' : 'Delivery')
+    : 'Pickup from warehouse';
+
+  [
+    ['Material',     o.material],
+    ['Dimensions',   parseFloat(o.length_m).toFixed(1) + 'm × 0.6m'],
+    ['Load capacity',o.load_capacity],
+    ['Safety cage',  o.cage ? parseFloat(o.cage_length_m || 0).toFixed(1) + 'm cage' : 'No'],
+    ['Coating',      o.coating || '—'],
+    ['Delivery',     delivLabel],
+    ['Installation', o.include_installation ? 'Yes' : 'No'],
+  ].forEach(([l, v]) => cfgEl.appendChild(ir(l, v)));
+
+  // Admin notes
+  const nc = document.getElementById('note-card');
+  const nt = document.getElementById('note-text');
+  if (o.message_from_abt && o.message_from_abt.trim()) {
+    nc.style.display = 'block';
+    nt.textContent   = o.message_from_abt;
+  } else {
+    nc.style.display = 'none';
+  }
+}
+
+// Auto-track from URL
+const urlParams = new URLSearchParams(window.location.search);
+const urlRef   = urlParams.get('ref');
+const urlEmail = urlParams.get('email');
+if (urlRef) {
+  document.getElementById('ref-input').value = urlRef.toUpperCase();
+  if (urlEmail) document.getElementById('email-input').value = urlEmail;
+  trackOrder();
+}
+</script>
+</body>
+</html>
